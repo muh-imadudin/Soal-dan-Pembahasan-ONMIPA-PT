@@ -1,0 +1,391 @@
+\chapter{Mekanika ONMIPA Wilayah 2021}
+
+% =========================================================
+\section*{Soal 1 (Hari Pertama)}
+\textbf{(15 menit)} Sebuah partikel bermassa $m$ bergerak sepanjang sumbu-$y$ dengan percepatan $a$. Besar gaya yang bekerja pada partikel tersebut sepanjang sumbu-$x$ adalah \ldots
+
+\vspace{0.5cm}
+\diketahui
+\[
+m\;(\text{massa}),\quad a\;(\text{percepatan}).
+\]
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.4\textwidth]{Gambar/1 mekanika 2021.png}
+\end{figure}
+
+\vspace{0.5cm}
+\penyelesaian
+
+Karena partikel hanya bergerak dan dipercepat pada arah sumbu-$y$, maka berdasarkan Hukum Newton II gaya yang bekerja ke arah sumbu-$x$ $=0$.
+
+\jawaban{\sum F_x=0}
+
+% =========================================================
+\newpage
+\section*{Soal 2 (Hari Pertama)}
+\textbf{(15 menit)} Seseorang berada dalam sebuah lift yang bergerak ke bawah dengan percepatan $a$. Kemudian ia menjatuhkan sebuah bola kecil bermassa $m$. Bila diketahui besar percepatan gravitasi Bumi adalah $g$, tentukanlah gaya yang bekerja pada bola tersebut menurut orang di lift.
+
+\vspace{0.5cm}
+\diketahui
+
+\[
+a\;(\text{percepatan}),\quad g\;(\text{gravitasi}),\quad m\;(\text{massa})
+\]
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.5\textwidth]{Gambar/2 mekanika 2021.drawio.png}
+\end{figure}
+
+\[
+\sum F_{b,l}=?
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+\[
+a_{b,l}=a_{b,t}+a_{t,l}.
+\]
+Karena kerangka acuan dibalik jadi simbolnya juga dibalik (positif ke negatif).
+\[
+a_{b,l}=a'_{b,t}-a'_{l,t},
+\]
+\[
+a_{b,l}=-g-(-a),
+\]
+\[
+a_{b,l}=a-g.
+\]
+Jadi,
+\[
+\sum F_{b,l}\equiv m\cdot a_{b,l},
+\]
+\[
+\sum F_{b,l}:=m(a-g).
+\]
+
+\jawaban{\sum F_{b,l}=m(a-g)}
+
+% =========================================================
+\newpage
+\section*{Soal 3 (Hari Pertama)}
+\textbf{(15 menit)} Sebuah partikel bermassa $m$ bergerak dengan kelajuan $v$ dan kemudian menabrak partikel lain yang diam dan bermassa sama. Bila setelah tumbukan kedua partikel tersebut bergerak bersama-sama, tentukanlah perubahan energi kinetik sistem tersebut.
+
+\vspace{0.5cm}
+\diketahui
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.3\textwidth]{Gambar/3 mekanika 2021.png}
+\end{figure}
+
+\[
+m\;(\text{massa}),\quad v\;(\text{kelajuan}),
+\]
+\[
+m_a=m_b=m,
+\]
+\[
+E_{k_1}\;(\text{sebelum tumbukan}),
+\]
+\[
+E_{k_2}\;(\text{setelah tumbukan}),
+\]
+\[
+\Delta E_k=?
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+Untuk mencari "$v$" kita menggunakan konsep kekekalan momentum ($p$):
+\[
+p_1\;(\text{sebelum tumbukan})=p_2\;(\text{setelah tumbukan}),
+\]
+\[
+m_av_1=(m_a+m_b)v_2.
+\]
+Karena $m_a=m_b$, maka kita memakai $m$ untuk $m_a$ dan $m_b$:
+\[
+mv_1=(m+m)v_2,
+\]
+\[
+mv_1=2mv_2,
+\]
+\[
+v_1=2v_2,
+\]
+\[
+v_2=\frac{v_1}{2}.
+\]
+
+Mencari $\Delta E_k$:
+\[
+\Delta E_k=E_{k_2}-E_{k_1},
+\]
+\[
+\Delta E_k=\frac{1}{2}(m+m)\left(\frac{v_1}{2}\right)^2-\frac{1}{2}mv_1^2,
+\]
+\[
+\Delta E_k=\frac{2}{2}mv\left(\frac{v_1}{2}\right)^2-\frac{2}{2}mv_1^2,
+\]
+\[
+\Delta E_k=-\frac{1}{4}mv_1^2.
+\]
+
+\jawaban{\Delta E_k=-\frac{1}{4}mv_1^2}
+
+% =========================================================
+\newpage
+\section*{Soal 4 (Hari Pertama)}
+\textbf{(20 menit)} Sebuah bola kecil bermassa $m$ dilemparkan ke atas dan dapat dianggap bergerak dalam bidang-$xz$ yang memenuhi persamaan berikut:
+\[
+m\frac{d^2\vec{r}}{dt^2}=-mg\hat{k},
+\]
+dengan $\vec{r}=x\hat{i}+z\hat{k}$.
+
+Bila diketahui posisi awal bola adalah di titik asal dan besar kecepatan awal bola adalah $v_0$, tentukanlah kecepatan dan posisi bola tersebut!
+
+\vspace{0.5cm}
+\diketahui
+
+\[
+m\frac{d^2\vec{r}}{dt^2}=-mg\hat{k},
+\]
+\[
+\vec{r}=x\hat{i}+z\hat{k},
+\]
+\[
+\vec{v}=?,
+\]
+\[
+\vec{r}=?\quad(\text{memakai variabel yang diketahui}).
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.2\textwidth]{Gambar/4 mekanika 2021.png}
+\end{figure}
+
+Ketika $t=0$:
+\[
+\vec{r}_0=x_0\hat{i}+z_0\hat{k}=0\hat{i}+0\hat{k}.
+\tag{1}
+\]
+\[
+\vec{v}_0=v_{0x}\hat{i}+v_{0z}\hat{k}
+\quad\longrightarrow\quad
+v_0^2=v_{0x}^2+v_{0z}^2.
+\tag{2}
+\]
+Ketika $t\ne 0$:
+\[
+\vec{r}=x_0\hat{i}+z_0\hat{k},
+\tag{3}
+\]
+\[
+\vec{v}=v_x\hat{i}+v_z\hat{k}.
+\tag{4}
+\]
+
+Lanjut ke persamaan awal:
+\[
+m\frac{d^2\vec{r}}{dt^2}=-mg\hat{k},
+\]
+\[
+\frac{d^2\vec{r}}{dt^2}=-g\hat{k},
+\]
+\[
+\frac{d\vec{v}}{dt}=-g\hat{k}.
+\]
+Masukkan persamaan (4):
+\[
+\frac{d}{dt}(v_x\hat{i}+v_z\hat{k})=0\hat{i}+(-g\hat{k}),
+\]
+\[
+\frac{dv_x}{dt}\hat{i}+\frac{dv_z}{dt}\hat{k}=0\hat{i}+(-g\hat{k}),
+\]
+\[
+\frac{dv_x}{dt}=0,
+\tag{5}
+\]
+dan
+\[
+\frac{dv_z}{dt}\hat{k}=-g\hat{k},
+\]
+dan
+\[
+\frac{dv_z}{dt}=-g.
+\tag{6}
+\]
+Kita integralkan (6) untuk mencari $v_z$:
+\[
+\frac{dv_z}{dt}=-g,
+\]
+\[
+\int_{v_{0z}}^{v_z}dv_z=-g\int_{0}^{t}dt,
+\]
+\[
+v_z-v_{0z}=-gt,
+\]
+\[
+v_z=v_{0z}-gt.
+\tag{7}
+\]
+Dari (5) dapat disimpulkan bahwa $v_x=\text{konstan}$, jadi
+\[
+v_x=v_{0x}.
+\tag{8}
+\]
+Untuk mencari $\vec{v}$ (kecepatan bola), masukkan (7) dan (8) ke (4):
+\[
+\vec{v}=v_x\hat{i}+v_z\hat{k},
+\tag{4}
+\]
+\[
+\vec{v}=v_{0x}\hat{i}+(v_{0z}-gt)\hat{k}.
+\tag{9}
+\]
+Dan karena bola dilempar ke arah sumbu-$z$, maka $v_x=v_{0x}=0$. Jadi untuk (9) bisa disederhanakan menjadi
+\[
+\vec{v}=(v_{0z}-gt)\hat{k}.
+\]
+
+Setelah menemukan $\vec{v}$ kita mencari $\vec{r}$:
+
+Diketahui bahwa hubungan $\vec{v}$ dan $\vec{r}$ ialah
+\[
+\frac{d\vec{r}}{dt}=\vec{v},
+\]
+kita integralkan menjadi
+\[
+\int_{\vec{r}_0}^{\vec{r}}d\vec{r}=\int_{0}^{t}\vec{v}\,dt.
+\]
+Kita masukkan (9):
+\[
+\vec{r}-\vec{r}_0=\int_0^t v_{0x}\,dt\,\hat{i}+\int_0^t (v_{0z}-gt)\,dt\,\hat{k}.
+\]
+Karena pada (1) $\vec{r}_0$ bisa dianggap $0$, jadi kita dapatkan $\vec{r}$ (posisi bola)
+\[
+\vec{r}=\int_{0}^{t}v_{0x}\,dt\,\hat{i}+\int_{0}^{t}(v_{0z}-gt)\,dt\,\hat{k}.
+\tag{10}
+\]
+Kita sederhanakan masing-masing sumbu ($x$ dan $z$):
+
+Sumbu $x$:
+\[
+\int_{0}^{t}v_{0x}\,dt=v_{0x}[t]_{0}^{t},
+\]
+\[
+\int_{0}^{t}v_{0x}\,dt=v_{0x}t.
+\tag{11}
+\]
+Sumbu $z$:
+\[
+\int_{0}^{t}(v_{0z}-gt)\,dt=\left[v_{0z}t-\frac{1}{2}gt^2\right]_{0}^{t},
+\]
+\[
+\int_{0}^{t}(v_{0z}-gt)\,dt=v_{0z}t-\frac{1}{2}gt^2.
+\tag{12}
+\]
+Masukkan (11) dan (12) ke (10):
+\[
+\vec{r}=v_{0x}t\hat{i}+\left(v_{0z}t-\frac{1}{2}gt^2\right)\hat{k}.
+\]
+Dan karena bola dilempar ke arah sumbu-$z$, maka $v_x=v_{0x}=0$. Jadi kita bisa sederhanakan menjadi
+\[
+\vec{r}=\left(v_{0z}t-\frac{1}{2}gt^2\right)\hat{k}.
+\]
+
+\jawaban{\vec{v}=(v_{0z}-gt)\hat{k},\qquad \vec{r}=\left(v_{0z}t-\frac{1}{2}gt^2\right)\hat{k}}
+
+% =========================================================
+\newpage
+\section*{Soal 5 (Hari Pertama)}
+\textbf{(25 menit)} Sebuah gaya $\vec{F}=(cx-3x^2)\hat{i}$ bekerja pada sebuah partikel sehingga partikel tersebut bergerak sepanjang sumbu-$x$, dengan $F$ dalam Newton, $x$ dalam meter, dan $c$ adalah suatu konstanta. Diketahui pada $x=0$, energi kinetik partikel adalah $20$ Joule, dan pada $x=3$ m, energi kinetik partikel tersebut $11$ Joule. Tentukan besarnya konstanta $c$ berikut satuannya (jika ada).
+
+\vspace{0.5cm}
+\diketahui
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.3\textwidth]{Gambar/5 mekanika 2021.png}
+\end{figure}
+
+Pada $x=0$:
+\[
+E_{k_1}=\frac{1}{2}mv_0^2=20~\text{J}.
+\tag{1}
+\]
+Pada $x=3$:
+\[
+E_{k_2}=\frac{1}{2}mv^2=11~\text{J}.
+\tag{2}
+\]
+\[
+\vec{F}=(cx-3x^2)\hat{i}.
+\tag{3}
+\]
+\[
+c=?\quad(\text{nilai dan satuannya}).
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+\[
+\sum\vec{F}=m\vec{a},
+\]
+\[
+\vec{F}=m\frac{d\vec{v}}{dt}.
+\]
+Karena sumbunya $x$ saja maka $\vec{F}$ dan $\vec{v}$ bisa dianggap $F$ dan $v$.
+\[
+F=m\frac{dv}{dt}.
+\]
+Masukkan (3):
+\[
+cx-3x^2=m\frac{dv}{dt}.
+\]
+Kita ubah $\frac{dv}{dt}$ menjadi $\frac{dv}{dx}\cdot\frac{dx}{dt}$ ($x=$ jarak) untuk mempermudah pengerjaan.
+\[
+cx-3x^2=m\frac{dv}{dx}\cdot\frac{dx}{dt}.
+\]
+Karena $\frac{dx}{dt}=v$, maka
+\[
+cx-3x^2=mv\frac{dv}{dx}.
+\]
+Kita pindah ruaskan dan integralkan:
+\[
+\int_{0}^{x=3}(cx-3x^2)\,dx=mv\int_{v_0}^{v}dv,
+\]
+\[
+\left[\frac{1}{2}cx^2-x^3\right]_{0}^{3}=\frac{1}{2}m(v^2-v_0^2),
+\]
+\[
+\left[\frac{1}{2}c(3)^2-(3)^3\right]-[0]=\frac{1}{2}mv^2-\frac{1}{2}mv_0^2.
+\]
+Di mana $\frac{1}{2}mv^2=E_{k_2}$ dan $\frac{1}{2}mv_0^2=E_{k_1}$, maka masukkan (1) dan (2):
+\[
+\frac{9}{2}c-27=11-20,
+\]
+\[
+\frac{9}{2}c=18,
+\]
+\[
+c=4.
+\]
+Mencari satuan $c$:
+\[
+\vec{F}=(cx-3x^2)\hat{i}.
+\tag{3}
+\]
+Satuan $\vec{F}$ ialah N (Newton) dan satuan $x$ ialah m (meter), maka satuan $c$ ialah $\frac{\text{N}}{\text{m}}$.
+
+\jawaban{c=4~\frac{\text{N}}{\text{m}}}

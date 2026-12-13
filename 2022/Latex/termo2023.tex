@@ -1,0 +1,415 @@
+\chapter{Termodinamika ONMIPA Wilayah 2023}
+
+% =========================================================
+\section*{Soal 1}
+\textbf{(10 menit)} Sebuah tabung diisi gas argon dan dijaga temperaturnya pada $27~^\circ\text{C}$ dan tekanan $1~\text{atm}$. Hitunglah laju rata-rata atom-atom gas argon tersebut jika diketahui massa molekul argon adalah $40~\text{gr/mol}$. Tetapan gas umum $=8{,}413~\text{J/mol K}$. Jika tekanan gas ditingkatkan $4$ kali lipat sedangkan volume dibuat tetap, hitunglah laju rata-rata gas tersebut.
+
+\vspace{0.5cm}
+\diketahui
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.6\textwidth]{Gambar/1 termo 2023.png}
+\end{figure}
+
+\[
+T_1=27~^\circ\text{C}=300~\text{K},
+\]
+\[
+P_1=1~\text{atm},
+\]
+\[
+M_r=40~\text{g/mol}=0{,}04~\text{kg/mol},
+\]
+\[
+R=8{,}413~\text{J/mol K},
+\]
+\[
+P_2=4~\text{atm},
+\]
+\[
+V_1=V_2,
+\]
+\[
+v_{\text{rata-rata}}=?
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+Rumus $v_{\text{average}}$:
+\[
+v_{\text{avg}}=\sqrt{\frac{8RT}{\pi M_r}}.
+\tag{1}
+\]
+
+Mencari $v_{\text{avg}}$ pada keadaan awal dengan (1):
+\[
+v_{\text{avg}}=\sqrt{\frac{8RT_1}{\pi M_r}},
+\]
+\[
+v_{\text{avg}}=\sqrt{(8(8{,}413)(300))}\,\pi(0{,}04),
+\]
+\[
+v_{\text{avg}}=\sqrt{160682},
+\]
+\[
+v_{\text{avg}}\approx 401~\frac{\text{m}}{\text{s}}\quad(\text{ketika }1~\text{atm}).
+\]
+
+Mencari keadaan 2 ($4$ atm):
+
+Rumus gas ideal:
+\[
+PV=nRT.
+\tag{2}
+\]
+Karena $n$, $R$, dan $V$ konstan maka kita sendirikan. Pindah ruaskan (2):
+\[
+\frac{P}{T}=\frac{nR}{V}=\text{konstan}.
+\tag{3}
+\]
+Dari (3) diketahui bahwa $P$ dan $T$ berubah. Maka untuk mencari nilai perubahannya kita bandingkan keadaan awal dan akhir. Kita memakai variabel $P_1,T_1$ (awal) dan $P_2,T_2$ (akhir):
+\[
+\frac{P_1}{T_1}=\frac{P_2}{T_2},
+\]
+\[
+P_1T_2=P_2T_1,
+\]
+\[
+1\cdot T_2=4(300),
+\]
+\[
+T_2=1200~\text{K}.
+\]
+
+Menghitung keadaan akhir dengan (1):
+\[
+v_{\text{avg}}=\sqrt{\frac{8RT_2}{\pi M_r}},
+\]
+\[
+v_{\text{avg}}=\sqrt{\frac{8(8{,}413)(1200)}{\pi(0{,}04)}},
+\]
+\[
+v_{\text{avg}}\approx 802~\frac{\text{m}}{\text{s}}.
+\]
+
+\jawaban{v_{\text{avg},1}\approx 401~\frac{\text{m}}{\text{s}},\qquad v_{\text{avg},2}\approx 802~\frac{\text{m}}{\text{s}}}
+
+% =========================================================
+\newpage
+\section*{Soal 2}
+\textbf{(10 menit)} Sebuah kalorimeter berisi $0{,}8$ kg air dan $0{,}2$ kg es, dipertahankan untuk selalu berada dalam kesetimbangan pada suhu $0~^\circ\text{C}$. Sepotong besi bermassa satu kilogram yang awalnya berada pada suhu $100~^\circ\text{C}$, dimasukkan ke dalam air tersebut. Jika semua proses ini berlangsung secara isotermal, tentukan apakah massa es masih tersisa. Kapasitas kalor besi adalah $450~\text{J/kgK}$ dan air $4180~\text{J/kgK}$; kalor lebur es adalah $336~\text{kJ/kg}$.
+
+\vspace{0.5cm}
+\diketahui
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.5\textwidth]{Gambar/2 termo 2023.png}
+\end{figure}
+
+\[
+m_{\text{air}}\;(\text{massa air})=0{,}8~\text{kg},
+\]
+\[
+m_{\text{es}}\;(\text{massa es})=0{,}2~\text{kg},
+\]
+\[
+c_{p,\text{besi}}\;(\text{kapasitas kalor besi})=450~\text{J/kgK},
+\]
+\[
+c_{p,\text{air}}\;(\text{kapasitas kalor air})=4180~\text{J/kgK},
+\]
+\[
+L_{\text{es}}\;(\text{kalor lebur es})=336~\text{kJ/kg},
+\]
+\[
+T_{\text{air}}\ \&\ T_{\text{es}}\;(\text{suhu air/es})=0~^\circ\text{C},
+\]
+\[
+T_{\text{besi}}\;(\text{suhu besi})=100~^\circ\text{C}.
+\]
+Proses tidak mengubah suhu ($T$ tetap $0~^\circ\text{C}$).
+
+Apakah massa es masih tersisa?
+
+\vspace{0.5cm}
+\penyelesaian
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.5\textwidth]{Gambar/2,2 termo 2023.png}
+\end{figure}
+
+Dari kurva pemanasan di atas kita menggunakan rumus kalor $Q_{\text{besi}}=mc_p\Delta T$ untuk nomor 1 dan 3. Sedangkan untuk nomor 2 kita menggunakan rumus $Q_{\text{es}}=mL$.
+
+Pertama kita mengidentifikasi kejadian nomor 1:
+\[
+Q_{\text{besi}}=m_{\text{besi}}c_{p,\text{besi}}\Delta T,
+\]
+\[
+Q_{\text{besi}}=1(450)(100),
+\]
+\[
+Q_{\text{besi}}=45000~\text{J}.
+\]
+
+Kita bandingkan dengan kalor mencairnya es:
+\[
+Q_{\text{es}}=mL_{\text{es}},
+\]
+\[
+Q_{\text{es}}=0{,}2(336000),
+\]
+\[
+Q_{\text{es}}=67200~\text{J}.
+\]
+
+Kita bandingkan kalor yang dilepas besi dan kalor yang dibutuhkan es untuk mencair semua:
+\[
+Q_{\text{besi}}=45000~\text{J},
+\]
+\[
+Q_{\text{es}}=67200~\text{J}.
+\]
+Ternyata $Q_{\text{es}}>Q_{\text{besi}}$. Jadi massa akhir es masih ada.
+
+\jawaban{\text{Massa es masih tersisa}}
+
+% =========================================================
+\newpage
+\section*{Soal 3}
+\textbf{(15 menit)} Sebuah model sistem molekuler sederhana terdiri atas $4$ partikel dengan energi total $5$ satuan. Distribusi partikel mengikuti susunan di tingkat energi dan degenerasi:
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.5\textwidth]{Gambar/3 termo 2023.png}
+\end{figure}
+
+\[
+E_0=0,\quad g_0=3,
+\]
+\[
+E_1=1~\text{satuan},\quad g_1=2,
+\]
+\[
+E_2=2~\text{satuan},\quad g_2=3,
+\]
+\[
+E_3=3~\text{satuan},\quad g_3=1.
+\]
+\begin{enumerate}[label=\alph*)]
+\item Buat skema semua status-makro sistem tersebut yang mungkin untuk statistik Fermi-Dirac.
+\item Hitung jumlah status-mikro untuk tiap tingkat energi dan masing-masing status-makro.
+\item Tentukan status-makro mana yang memiliki probabilitas terbesar.
+\end{enumerate}
+
+\vspace{0.5cm}
+\diketahui
+
+$4$ partikel,
+
+$5$ satuan energi.
+
+\vspace{0.5cm}
+\penyelesaian
+
+\textbf{a.)} Kita cari kemungkinan yang total energinya $5$:
+\begin{enumerate}
+\item $1E_0+1E_1+2E_2$
+\item $1E_0+2E_1+1E_3$
+\item $2E_0+1E_2+1E_3$
+\end{enumerate}
+
+\textbf{b.)} Kita cari nilai status mikro dari kemungkinan di poin a. Kita memakai konsep kombinasi ($n=$ jumlah kotak, $r=$ jumlah partikel):
+\[
+\prod_{i}\frac{n!}{r!\,(n-r)!}.
+\]
+\[
+1)\quad
+\frac{3!}{1!\,2!}\cdot\frac{2!}{1!\,1!}\cdot\frac{3!}{2!\,1!}=18,
+\]
+\[
+2)\quad
+\frac{3!}{1!\,2!}\cdot\frac{2!}{2!\,0!}\cdot\frac{1!}{1!\,0!}=3,
+\]
+\[
+3)\quad
+\frac{3!}{2!\,1!}\cdot\frac{3!}{1!\,2!}\cdot\frac{1!}{1!\,0!}=9.
+\]
+
+\textbf{c)} Mencari nilai yang paling besar/mungkin: $18$.
+
+\jawaban{W_1=18,\quad W_2=3,\quad W_3=9,\quad W_{\max}=18}
+
+% =========================================================
+\newpage
+\section*{Soal 4}
+\textbf{(20 menit)} Tangki sebesar $4$ liter berisi oksigen pada tekanan awal $1$ bar dan dipertahankan pada suhu $13~^\circ\text{C}$. Setengah dari gas dibiarkan keluar secara perlahan. Berapa banyak panas yang harus disuplai ke gas di dalam tangki oleh termostat selama proses ini?
+
+\vspace{0.5cm}
+\diketahui
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.4\textwidth]{Gambar/4 termo 2023.png}
+\end{figure}
+
+\[
+V_{O_2}=4~\text{L}=0{,}004~\text{m}^3,
+\]
+\[
+P=1~\text{bar}=10^5~\text{Pa},
+\]
+\[
+T=13~^\circ\text{C}=286~\text{K},
+\]
+$\tfrac12$ massa keluar.
+
+Dicari $Q=?$
+
+\vspace{0.5cm}
+\penyelesaian
+
+Persamaan energi untuk sistem terbuka tak tunak:
+\[
+Q=W+\Delta U+m_{\text{out}}h.
+\]
+Karena tangki bersifat tetap (tidak dikenai usaha atau $W=0$), maka
+\[
+Q=\Delta U+m_{\text{out}}h.
+\tag{1}
+\]
+
+Mencari $m_{\text{out}}$ (massa yang keluar):
+\[
+m_{\text{out}}=\frac{1}{2}m_1.
+\tag{2}
+\]
+
+Mencari massa pada keadaan awal ($m_1$):
+
+Rumus gas ideal:
+\[
+PV=nRT.
+\tag{3}
+\]
+
+Rumus massa:
+\[
+m=nM_{r,O_2};
+\]
+\[
+n=\frac{m}{M_{r,O_2}}.
+\tag{4}
+\]
+
+Masukkan (4) ke (3):
+\[
+PV=\frac{m}{M_r}RT,
+\]
+\[
+m=PV\frac{M_r}{RT}.
+\tag{5}
+\]
+\[
+M_r=32~\text{g/mol}\rightarrow 0{,}032~\text{kg/mol}.
+\tag{6}
+\]
+
+Untuk mencari massa awal kita memakai (5):
+\[
+m_1=PV\frac{M_r}{RT},
+\]
+\[
+m_1=(10^5)(0{,}004)\frac{0{,}032}{8{,}314(286)}\approx 0{,}0054~\text{kg}.
+\tag{7}
+\]
+
+Mencari $\Delta U$:
+\[
+\Delta U=U_2-U_1.
+\tag{8}
+\]
+
+Rumus energi dalam ($U$):
+\[
+U=mu.
+\tag{9}
+\]
+
+Masukkan (9) ke (8):
+\[
+\Delta U=m_2u-m_1u.
+\tag{10}
+\]
+
+Kita mencari massa akhir. Dan karena massa akhir ialah massa awal yang berkurang $\tfrac12$, maka
+\[
+m_2=m_1-m_{\text{out}}.
+\tag{11}
+\]
+
+Masukkan (2) ke (11):
+\[
+m_2=m_1-\frac{1}{2}m_1=\frac{1}{2}m_1.
+\tag{12}
+\]
+
+Masukkan (12) ke (10):
+\[
+\Delta U=\frac{1}{2}m_1u-m_1u,
+\]
+\[
+\Delta U=-\frac{1}{2}m_1u.
+\tag{13}
+\]
+
+Masukkan (2) dan (13) ke (1):
+\[
+Q=\Delta U+m_{\text{out}}h,
+\]
+\[
+Q=-\frac{1}{2}m_1u+\frac{1}{2}m_1h,
+\]
+\[
+Q=\frac{1}{2}m_1(h-u).
+\tag{14}
+\]
+
+Mencari $(h-u)$ dari rumus entalpi:
+\[
+H=U+PV.
+\tag{15}
+\]
+Dan karena pada (14) kita mencari nilai $(h-u)$, maka kita membagi rumus (15) dengan $m$:
+\[
+\frac{H}{m}=\frac{U}{m}+\frac{PV}{m},
+\]
+\[
+h=u+Pv,
+\]
+\[
+h-u=Pv,
+\]
+\[
+h-u=\frac{PV}{m_1}.
+\tag{16}
+\]
+
+Masukkan (16) ke (14):
+\[
+Q=\frac{1}{2}m_1\left(\frac{PV}{m_1}\right),
+\]
+\[
+Q=\frac{1}{2}PV,
+\]
+\[
+Q=\frac{1}{2}\cdot 10^5(0{,}004),
+\]
+\[
+Q=400\left(\frac{1}{2}\right)=200~\text{J}.
+\]
+
+\jawaban{Q=200~\text{J}}

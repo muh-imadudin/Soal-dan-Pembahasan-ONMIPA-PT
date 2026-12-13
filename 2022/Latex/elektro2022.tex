@@ -1,0 +1,273 @@
+\chapter{Elektrodinamika ONMIPA Wilayah 2022}
+
+% =========================================================
+\section*{Soal 6}
+\textbf{(10 menit)} Tinjau suatu gaya konservatif $A=f(x)$. Tentukanlah besarnya energi yang dibutuhkan oleh gaya tersebut untuk melakukan kerja yang memenuhi ketentuan $\oint A\,dx$.
+
+\vspace{0.5cm}
+\diketahui
+$A=$ gaya.
+\\
+Ilustrasi:
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.4\textwidth]{Gambar/1 elektro 2022.png}
+\end{figure}
+
+\vspace{0.5cm}
+\penyelesaian
+
+Mencari besar energi:
+\[
+W=Fs,
+\]
+\[
+\oint \vec{A}\cdot d\vec{x}.
+\]
+Jika ketentuannya titik awal $=$ titik akhir, karena untuk $x$ (atau $s$) $=0$, jadi $W=0$ juga. Energi $(W)=0$.
+\[
+\oint \vec{A}=0.
+\]
+
+\jawaban{W=0,\qquad \oint \vec{A}\cdot d\vec{x}=0}
+
+% =========================================================
+\newpage
+\section*{Soal 7}
+\textbf{(15 menit)} Sebuah kumparan silindris yang homogen memiliki jari-jari $r_1=1$ m, panjang $l_1=1$ m, dan jumlah lilitan $N_1=100$. Anggap kumparan ini berada di ruang vakum. Koaksial pada sumbu silinder ini terdapat kumparan silindris kedua dengan jari-jari $r_2=10$ cm, panjang $l_2=10$ cm, dan jumlah lilitan $N_2=100$. Tentukan induktansi mutual dari kedua kumparan tersebut!
+
+\vspace{0.5cm}
+\diketahui
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.4\textwidth]{Gambar/2 elektro 2022.png}
+\end{figure}
+
+\[
+R_1=1~\text{m},
+\]
+\[
+L_1=1~\text{m},
+\]
+\[
+N_1=100,
+\]
+\[
+R_2=0{,}1~\text{m},
+\]
+\[
+L_2=0{,}1~\text{m},
+\]
+\[
+N_2=100.
+\]
+Dicari induktansi mutual $(M)=?$
+
+\vspace{0.5cm}
+\penyelesaian
+
+Rumus induktansi mutual $(M)$:
+\[
+M=\frac{\phi_{\text{total}}}{I_1};\qquad \phi\ (\text{fluks}).
+\]
+Kita mencari fluks total:
+\[
+\phi_{\text{tot}}=N_2\cdot\phi_{\text{satuan}}.
+\]
+Mencari fluks satuan:
+\[
+\phi_{\text{satuan}}=B_1\cdot A_2.
+\]
+Mencari medan magnet kumparan 1:
+\[
+B_1=\frac{\mu_0 I_1 N_1}{l_1}.
+\]
+\[
+\mu_0=4\pi\times 10^{-7}.
+\]
+\[
+B_1=\frac{\mu_0 I_1\cdot 100}{1},
+\]
+\[
+B_1=100\mu_0 I_1.
+\]
+Fluks satuan:
+\[
+\phi_{\text{satuan}}=B_1\cdot A_2,
+\]
+\[
+A_2=\pi\times (0{,}1)^2=0{,}01\pi,
+\]
+\[
+\phi_{\text{satuan}}=100\mu_0 I_1\times 0{,}01\pi=\pi\mu_0 I_1.
+\]
+Fluks total:
+\[
+\phi_{\text{tot}}=N_2\cdot\phi_{\text{satuan}}=100\pi\mu_0 I_1.
+\]
+Rumus induktansi mutual:
+\[
+M=\frac{\phi_{\text{total}}}{I_1},
+\]
+\[
+M=\frac{100\pi\mu_0 I_1}{I_1}=100\pi\mu_0.
+\]
+\[
+M=100\times 3{,}14\times 4\times 3{,}14\times 10^{-7}=3{,}94\times 10^{-4}~\text{H}.
+\]
+
+\jawaban{M=3{,}94\times 10^{-4}~\text{H}}
+
+% =========================================================
+\newpage
+\section*{Soal 8}
+\textbf{(20 menit)} Diketahui suatu distribusi muatan listrik statik menghasilkan medan listrik arah radial dalam bentuk:
+\[
+\vec{E}=k\frac{e^{-ar}}{r}\hat{r},
+\]
+dengan $k$ dan $a$ adalah konstanta. Tentukan muatan total $Q$ penghasil medan tersebut!
+
+\vspace{0.5cm}
+\diketahui
+
+$E$ (medan listrik), $k$ \& $a$ (konstanta).
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.4\textwidth]{Gambar/3 elektro 2022.png}
+\end{figure}
+
+Dicari $Q$ (muatan) total $=?$
+
+\vspace{0.5cm}
+\penyelesaian
+
+Persamaan Gauss:
+\[
+\oint \vec{E}\cdot d\vec{A}=\frac{q}{\varepsilon_0}.
+\]
+Asumsi bentuknya bola:
+\[
+E\cdot A=\frac{q}{\varepsilon_0}.
+\]
+Mencari $Q$ total:
+\[
+Q=\lim_{r\to\infty}q(r).
+\]
+\[
+Q=\lim_{r\to\infty}4\varepsilon_0 k\,e^{-ar}\pi r.
+\]
+Pada bagian $e^{-ar}$:
+\[
+e^{-a\infty}\approx\frac{e}{\infty}=0.
+\]
+\[
+Q=\lim_{r\to\infty}4\varepsilon_0 k\cdot 0\cdot\pi r=0,
+\]
+\[
+Q=0.
+\]
+
+\jawaban{Q=0}
+
+% =========================================================
+\newpage
+\section*{Soal 9}
+\textbf{(25 menit)} Sebuah kapasitor keping sejajar dengan luas pelat $0{,}2~\text{m}^2$ dan jarak pelat $1~\text{cm}$ dimuati hingga mencapai tegangan $1000~\text{V}$ dan kemudian diputus dari baterai. Setelah itu kedua pelat ditarik hingga terpisah menjadi dua kali jarak pelat semula. Jika $\epsilon_0=8{,}9\times 10^{-12}~\text{C}^2/(\text{N}\cdot\text{m}^2)$, tentukan:
+\begin{enumerate}[label=\alph*.]
+\item usaha yang diperlukan untuk menarik kedua pelat tersebut,
+\item tegangan akhir pada kapasitor.
+\end{enumerate}
+
+\vspace{0.5cm}
+\diketahui
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.4\textwidth]{Gambar/4 elektro 2022.png}
+\end{figure}
+\[
+A=0{,}2~\text{m}^2,
+\]
+\[
+d_1=1~\text{cm}=0{,}01~\text{m},
+\]
+\[
+V_1=1000~\text{V},
+\]
+Muatan sama $(Q_1=Q_2=Q)$,
+\[
+d_2=2d_1.
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+\textbf{A.} Usaha yang diperlukan:
+\[
+W=\Delta U,
+\]
+\[
+W=U_2-U_1.
+\]
+Mencari energi 1 ($U_1$):
+\[
+U_1=\frac{1}{2}\frac{Q^2}{C_1},
+\]
+\[
+Q=C_1V_1=C_2V_2.
+\]
+Kita substitusikan:
+\[
+U_1=\frac{1}{2}\frac{C_1^2V_1^2}{C_1}=\frac{1}{2}C_1V_1^2.
+\]
+Mencari $U_2$:
+\[
+U_2=\frac{1}{2}\frac{Q^2}{C_2}=\frac{1}{2}\frac{C_1^2V_1^2}{C_2}.
+\]
+Mencari $C_2$:
+\[
+C_2=\frac{\varepsilon_0 A}{d_2}.
+\]
+Diketahui dari soal bahwa $d_2$ itu $2$ kali $d_1$. Substitusikan $d_2=2d_1$:
+\[
+C_2=\frac{\varepsilon_0 A}{2d_1}=\frac{1}{2}C_1.
+\]
+\[
+C_1=\frac{\varepsilon_0 A}{d_1}.
+\]
+Kita substitusikan $C_2$ ke persamaan $U_2$:
+\[
+U_2=\frac{1}{2}\frac{C_1^2V_1^2}{\frac{1}{2}C_1},
+\]
+\[
+U_2=C_1V_1^2.
+\]
+Mencari usaha ($W$):
+\[
+W=\Delta U=U_2-U_1,
+\]
+\[
+W=C_1V_1^2-\frac{1}{2}C_1V_1^2=\frac{1}{2}C_1V_1^2,
+\]
+\[
+W=\frac{1}{2}\frac{\varepsilon_0 A}{d_1}V_1^2=8{,}9\times 10^{-5}~\text{J}.
+\]
+
+\textbf{B.} Mencari tegangan akhir ($V_2$):
+\[
+Q=C_2V_2,
+\]
+\[
+V_2=\frac{Q}{C_2}.
+\]
+Kita substitusikan $C_2$:
+\[
+V_2=\frac{2Q}{C_1}.
+\]
+Karena $Q=C_1V_1$ juga, jadi kita substitusikan $Q$:
+\[
+V_2=2\frac{C_1V_1}{C_1}=2V_1=2(1000)=2000~\text{V}.
+\]
+
+\jawaban{W=8{,}9\times 10^{-5}~\text{J},\qquad V_2=2000~\text{V}}

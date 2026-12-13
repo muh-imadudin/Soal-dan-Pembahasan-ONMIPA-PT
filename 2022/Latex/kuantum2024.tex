@@ -1,0 +1,253 @@
+\chapter{Fisika Kuantum ONMIPA Wilayah 2024}
+
+% =========================================================
+\section*{Soal 6}
+\textbf{(10 menit)} Sebuah cahaya merah dengan panjang gelombang $\lambda=700$ nm dan cahaya biru dengan panjang gelombang $\lambda=450$ nm memiliki intensitas yang sama.
+\begin{enumerate}[label=\alph*.]
+\item Hitunglah energi foton untuk masing-masing cahaya tersebut.
+\item Jika Cesium (Cs) mempunyai ambang energi/fungsi kerja $2{,}14$ eV. Apakah akan terjadi efek fotolistrik untuk kedua gelombang tersebut, atau salah satu saja atau keduanya tidak mampu menghasilkan efek fotolistrik?
+\end{enumerate}
+
+\vspace{0.5cm}
+\penyelesaian
+
+\textbf{A.}
+
+Rumus energi foton:
+\[
+E=\frac{hc}{\lambda};
+\]
+\[
+h=6{,}626\times 10^{-34};\qquad c=3\times 10^8~\frac{\text{m}}{\text{s}}.
+\]
+\[
+E_{\text{merah}}=6{,}626\times 10^{-34}\cdot\frac{3\times 10^8}{700\times 10^{-9}}=2{,}84\times 10^{-19}~\text{J}.
+\]
+\[
+E_{\text{biru}}=6{,}626\times 10^{-34}\cdot\left(\frac{3\times 10^8}{450\times 10^{-9}}\right)=4{,}42\times 10^{-19}~\text{J}.
+\]
+
+\textbf{B.}
+
+\[
+W\;(\text{ambang energi})=2{,}14~\text{eV}=2{,}14\cdot 1{,}6\times 10^{-19}~\text{J},
+\]
+\[
+W=3{,}424\times 10^{-19}~\text{J}.
+\]
+Syarat efek fotolistrik ialah
+\[
+E>W.
+\]
+Jadi, cahaya biru mengalami efek fotolistrik, sedangkan cahaya merah tidak.
+
+\jawaban{E_{\text{merah}}=2{,}84\times 10^{-19}~\text{J},\quad E_{\text{biru}}=4{,}42\times 10^{-19}~\text{J}}
+
+% =========================================================
+\newpage
+\section*{Soal 8}
+\textbf{(15 menit)} Tinjau sebuah atom hidrogen yang memiliki transisi elektron dari level energi utama $n=2$ ke level energi utama $n=4$.
+\begin{enumerate}[label=\alph*.]
+\item Hitunglah panjang gelombang foton yang diserap atau dipancarkan selama transisi ini.
+\item Apakah proses ini menyerap energi luar atau memancarkan energi selama elektron berpindah posisi ini?
+\item Cahaya warna apakah, jika diberikan informasi rentang panjang gelombang sebagai berikut:\\
+Violet: 380 nm -- 450 nm; Biru: 450 nm -- 495 nm; Hijau: 495 nm -- 570 nm;\\
+Kuning: 570 nm -- 590 nm; Oranye: 590 nm -- 620 nm; Merah: 620 nm -- 750 nm.
+\end{enumerate}
+
+\vspace{0.5cm}
+\diketahui
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.5\textwidth]{Gambar/3 fismod 2024.png}
+\end{figure}
+
+(Perpindahan tingkat energi elektron bisa menyerap atau memancarkan energi.)
+\[
+n_1=2,
+\]
+\[
+n_2=4.
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+\textbf{A.}
+
+\[
+\lambda=?
+\]
+
+Rumus Energi Foton:
+\[
+E_f=\frac{hc}{\lambda};\qquad h=6{,}26\times 10^{-34}~\text{Js};\quad c=3\times 10^8.
+\]
+Rumus Energi Elektron di kulit $n$:
+\[
+E_n=-\frac{13{,}6}{n^2}~\text{eV}.
+\]
+\[
+E_n=\frac{-13{,}6\cdot 1{,}6\times 10^{-19}}{n^2}~\text{J}=\frac{-2{,}176\times 10^{-18}}{n^2}~\text{J}.
+\]
+Masukkan nilai $n_1$ dan $n_2$:
+\[
+E_{n1}=\frac{-2{,}176\times 10^{-18}}{2^2}=\frac{-2{,}176\times 10^{-18}}{4},
+\]
+\[
+E_{n2}=\frac{-2{,}176\times 10^{-18}}{4^2}=\frac{-2{,}176\times 10^{-18}}{16}.
+\]
+Mencari $\lambda$:
+\[
+E_f=E_{n2}-E_{n1},
+\]
+\[
+\frac{hc}{\lambda}=\frac{-2{,}176\times 10^{-18}}{16}-\left(\frac{-2{,}176\times 10^{-18}}{4}\right),
+\]
+\[
+\frac{6{,}26\times 10^{-34}\cdot 3\times 10^8}{\lambda}=\frac{-2{,}176\times 10^{-18}}{16}-\left(\frac{-2{,}176\times 10^{-18}}{4}\right),
+\]
+\[
+\lambda=487{,}2~\text{nm}.
+\]
+
+\textbf{B.} Menyerap.
+
+\textbf{C.} Berwarna biru.
+
+\jawaban{\lambda=487{,}2~\text{nm},\quad \text{menyerap, warna biru}}
+
+% =========================================================
+\newpage
+\section*{Soal 10}
+\textbf{(35 menit)} Sebuah partikel dengan massa $m=1~\text{kg}$ bergerak dalam potensial $V(x)=V_0\sin^2\left(\frac{\pi x}{\lambda}\right)$ di mana $V_0=20~\text{eV}$ dan $\lambda=1~\text{nm}$. Jika $m$ massa partikel, $V$ potensial energi, $E$ energi partikel dan $\lambda$ adalah panjang gelombang serta $x$ adalah posisi, hitung:
+\begin{enumerate}[label=\alph*.]
+\item nilai energi total ($E$) partikel dalam keadaan dasar,
+\item nilai $V$ maksimal dibandingkan dengan nilai $E$ di keadaan dasar,
+\item Jelaskan makna dari jawaban b.
+\end{enumerate}
+
+\vspace{0.5cm}
+\diketahui
+
+\[
+V(x)=V_0\sin^2\left(\frac{\pi x}{\lambda}\right),
+\]
+\[
+m=1~\text{kg},
+\]
+\[
+V_0=20~\text{eV},
+\]
+\[
+\lambda=1~\text{nm}=10^{-9}~\text{m}.
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+\textbf{A.}
+
+\[
+V_{\min}=0,
+\]
+\[
+V_{\max}=20~\text{eV}.
+\]
+Karena ditanyakan pada kondisi dasar, maka kita bisa memakai pendekatan osilator harmonik.
+\[
+\sin\theta\approx\theta,
+\]
+\[
+\sin^2\theta\approx\theta^2.
+\]
+Maka
+\[
+V(x)=V_0\left(\frac{\pi x}{\lambda}\right)^2.
+\tag{1}
+\]
+Energi potensial osilator harmonik:
+\[
+V(x)=\frac{1}{2}m\omega^2x^2.
+\tag{2}
+\]
+
+Substitusi (1) dan (2):
+\[
+\frac{1}{2}m\omega^2x^2=V_0\left(\frac{\pi x}{\lambda}\right)^2,
+\]
+\[
+\frac{1}{2}\omega^2x^2=\frac{V_0\pi^2x^2}{\lambda^2},
+\]
+\[
+\frac{1}{2}m\omega^2=\frac{V_0\pi^2}{\lambda^2},
+\]
+\[
+\omega=\sqrt{\frac{2V_0\pi^2}{m\lambda^2}}.
+\tag{3}
+\]
+
+Energi dasar osilator harmonik:
+\[
+E_0=\frac{1}{2}\hbar\omega.
+\tag{4}
+\]
+\[
+\text{catatan: }\hbar=1{,}055\times 10^{-34}~\text{Js}.
+\]
+
+Ubah nilai $V_0$ dari eV ke Joule:
+\[
+V_0=20~\text{eV},
+\]
+\[
+V_0=20\times (1{,}602\times 10^{-19}),
+\]
+\[
+V_0=3{,}204\times 10^{-18}.
+\tag{5}
+\]
+
+Masukkan (5) ke (3) untuk mencari $\omega$:
+\[
+\omega=\sqrt{\left(\frac{2(3{,}204\times 10^{-18})\pi^2}{(1)(10^{-9})^2}\right)},
+\]
+\[
+\omega\approx 7{,}95~\frac{\text{rad}}{\text{s}}.
+\tag{6}
+\]
+
+Masukkan (6) ke (4) untuk mencari $E_0$:
+\[
+E_0=\frac{2}{1}(1{,}055\times 10^{-34})(7{,}95),
+\]
+\[
+E_0=4{,}19\times 10^{-34}~\text{J}.
+\]
+
+Konversi Joule ke eV:
+\[
+E_0=2{,}62\times 10^{-15}~\text{eV}.
+\]
+
+\textbf{B.}
+
+\[
+V_{\max}=20~\text{eV},
+\]
+\[
+E_0=2{,}62\times 10^{-15}~\text{eV},
+\]
+\[
+\frac{V_{\max}}{E_0}=\frac{20}{2{,}62\times 10^{-15}},
+\]
+\[
+\frac{V_{\max}}{E_0}\approx 7{,}64\times 10^{15}.
+\]
+
+\textbf{C.}
+
+Energi partikel jauh di bawah penghalang potensial sehingga secara kuantum probabilitas untuk menembus penghalang potensial sangatlah kecil.
+
+\jawaban{E_0=4{,}19\times 10^{-34}~\text{J}=2{,}62\times 10^{-15}~\text{eV},\quad \frac{V_{\max}}{E_0}\approx 7{,}64\times 10^{15}}

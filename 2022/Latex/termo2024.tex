@@ -1,0 +1,602 @@
+\chapter{Termodinamika ONMIPA Wilayah 2024}
+
+% =========================================================
+\section*{Soal 1}
+\textbf{(10 menit)} Sebuah bejana dengan volume $V=7{,}5$ L dan suhu $T=27$ C berisi campuran gas $0{,}10$ mol oksigen, $0{,}20$ mol nitrogen, dan $0{,}30$ mol karbon dioksida. Anggap gas-gas tersebut ideal. Tentukan tekanan campuran gas tersebut!
+
+\vspace{0.5cm}
+\diketahui
+
+\[
+\begin{aligned}
+V &= 7{,}5~\text{L},\\
+T &= 27~\text{C}=300~\text{K},\\
+n_1\;(\text{oksigen}) &= 0{,}1,\\
+n_2\;(\text{nitrogen}) &= 0{,}2,\\
+n_3\;(\text{karbon dioksida}) &= 0{,}3.
+\end{aligned}
+\]
+Berlaku Hukum Gas Ideal.
+\[
+P_{tot}=?
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+Rumus gas ideal:
+\[
+\begin{aligned}
+PV &= nRT,\\
+R &= 0{,}082~\frac{\text{L atm}}{\text{mol K}}.
+\end{aligned}
+\]
+Dicari $P$:
+\[
+P=\frac{nRT}{V}.
+\]
+Mencari $n$ total:
+\[
+\begin{aligned}
+n_{tot} &= n_1+n_2+n_3,\\
+n_{tot} &= 0{,}1+0{,}2+0{,}3,\\
+n_{tot} &= 0{,}6~\text{mol}.
+\end{aligned}
+\]
+Mencari jawaban $P$:
+\[
+P=\frac{0{,}6\times 0{,}082\times 300}{7{,}5}=1{,}968~\text{atm}.
+\]
+
+\jawaban{P=1{,}968~\text{atm}}
+
+% =========================================================
+\newpage
+\section*{Soal 2}
+\textbf{(15 menit)} Sebuah silinder vertikal yang kedua ujungnya ditutup dilengkapi dengan piston yang mudah bergerak sedemikian sehingga piston ini dapat membagi volume silinder menjadi dua bagian. Masing-masing bagiannya berisi satu mol udara. Dalam kondisi setimbang pada $T_0=27$ C, volume bagian atas piston ternyata $a=4{,}0$ kali lebih besar dibandingkan volume bagian bawahnya. Agar perbandingan volume ini menjadi $a'=3{,}0$, tentukan temperatur udara dalam piston tersebut (dalam \textdegree K).
+
+\vspace{0.5cm}
+\diketahui
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.6\textwidth]{Gambar/2 termo 2024.png}
+\end{figure}
+\[
+n_a=n_b=1,
+\]
+\[
+T_0=27^\circ\text{C}=300~\text{K},
+\]
+\[
+V_a:V_b=4:1,
+\]
+\[
+V_a':V_b'=3:1,
+\]
+\[
+T'=?
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+Keadaan 1:
+
+Rasio $V$ (volume):
+\[
+V=V_a+V_b,
+\]
+\[
+V=\frac{4}{5}V+\frac{1}{5}V.
+\]
+\[
+V_a=\frac{4}{5}V
+\tag{1}
+\]
+\[
+V_b=\frac{1}{5}V
+\tag{2}
+\]
+
+Kesetimbangan gas ideal untuk molekul $a$ dan $b$:
+\[
+P_aV_a=nRT,
+\]
+\[
+P_bV_b=nRT.
+\]
+
+Kita substitusikan keduanya:
+\[
+P_aV_a=P_bV_b.
+\tag{3}
+\]
+
+Masukkan (1) dan (2) ke (3):
+\[
+P_a\frac{4}{5}V=P_b\frac{1}{5}V,
+\]
+\[
+4P_a=P_b.
+\tag{4}
+\]
+
+Identifikasi tekanan:
+\[
+P_b=P_a+P_p.
+\tag{5}
+\]
+$P_p$ ialah tekanan piston ke bawah karena beratnya.
+
+Masukkan (4) ke (5):
+\[
+4P_a=P_a+P_p,
+\]
+\[
+P_p=3P_a.
+\tag{6}
+\]
+
+Mencari $P_a$:
+\[
+P_aV_a=nRT,
+\]
+\[
+P_a=\frac{nRT}{V_a}.
+\tag{7}
+\]
+
+Memasukkan (7) ke (6):
+\[
+P_p=\frac{3nRT}{V_a},
+\]
+\[
+P_p=\frac{3nRT}{4V},
+\]
+\[
+P_p=\frac{1125R}{V}.
+\tag{8}
+\]
+
+Keadaan 2:
+
+Rasio volume:
+\[
+\frac{V_a'}{V_b'}=\frac{3}{1},
+\]
+\[
+V=V_a'+V_b',
+\]
+\[
+V_a'=\frac{3}{4}V,
+\]
+\[
+V_b'=\frac{1}{4}V.
+\]
+
+Keseimbangan dari hukum gas ideal:
+\[
+P_a'V_a'=P_b'V_b',
+\]
+\[
+P_a'\frac{3}{4}V=P_b'\frac{1}{4}V,
+\]
+\[
+3P_a'=P_b'.
+\tag{9}
+\]
+
+Analisis tekanan sistem:
+\[
+P_b'=P_a'+P_p.
+\tag{10}
+\]
+
+Masukkan (8) dan (9) ke (10):
+\[
+3P_a'=P_a'+\frac{1125R}{V},
+\]
+\[
+2P_a'=\frac{1125R}{V}.
+\tag{11}
+\]
+
+Mencari nilai $P_a'$:
+\[
+PV=nRT,
+\]
+\[
+P_a'=\frac{nRT'}{V_a'}.
+\tag{12}
+\]
+
+Masukkan (12) ke (11):
+\[
+2\frac{nRT'}{V_a'}=\frac{1125R}{V},
+\]
+\[
+2\frac{nRT'}{\frac{3}{4}V}=\frac{1125R}{V},
+\]
+\[
+T'=421{,}87~\text{K}.
+\]
+
+\jawaban{T'=421{,}87~\text{K}}
+
+% =========================================================
+\newpage
+\section*{Soal 3}
+\textbf{(15 menit)} Tiga mol gas ideal yang mula-mula bersuhu $T_0=27$ C mengalami pemuaian isotermal hingga volumenya menjadi $5{,}0$ kali volume awalnya. Kemudian gas dipanaskan secara isokhorik sehingga tekanan pada keadaan akhir menjadi sama dengan tekanan pada keadaan awal. Jumlah total kalor yang dipindahkan ke gas selama proses sama dengan $Q=80$ kJ. Tentukan nilai $\gamma=C_p/C_v$ untuk gas ini.
+
+\vspace{0.5cm}
+\diketahui
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.6\textwidth]{Gambar/3 termo 2024.png}
+\end{figure}
+
+\[
+n=3
+\tag{1}
+\]
+\[
+T_0=27~\text{C}=300~\text{K}
+\tag{2}
+\]
+\[
+Q=80~\text{kJ}=80000~\text{J}
+\tag{3}
+\]
+\begin{itemize}
+\item Isotermal: $(\Delta T=0)$
+\[
+V_b=5V_a
+\tag{4}
+\]
+\item Isokhorik: $(\Delta V=0)$
+\[
+P_c=P_a
+\tag{5}
+\]
+\end{itemize}
+\[
+\gamma=\frac{C_p}{C_v}=?
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+Analisis proses isotermal (A ke B):
+\[
+\Delta T=0.
+\tag{6}
+\]
+Persamaan gas ideal. Karena berlaku (6), maka $T=T_a=T_b$:
+\[
+P_aV_a=nRT
+\tag{7}
+\]
+\[
+P_bV_b=nRT
+\tag{8}
+\]
+
+Substitusikan (7) dan (8):
+\[
+P_aV_a=P_bV_b,
+\]
+\[
+P_aV_a=P_b\,5V_a,
+\]
+\[
+P_a=5P_b.
+\tag{9}
+\]
+
+Mencari $W$ (usaha) dari A ke B:
+\[
+W=nRT\ln\left(\frac{V_b}{V_a}\right).
+\tag{10}
+\]
+
+Masukkan (1), (2), (4) ke (10):
+\[
+W=nRT\ln(5),
+\]
+\[
+W=3\times 8{,}314\times 300\times \ln(5),
+\]
+\[
+W=12042{,}78~\text{J}.
+\tag{11}
+\]
+
+Mencari $Q$ dari A ke B:
+\[
+Q_{\text{isotermal}}=\Delta U+W,
+\]
+\[
+\Delta U=n\cdot C_v\cdot \Delta T.
+\]
+Karena berlaku (6), maka
+\[
+Q_{\text{isotermal}}=W.
+\tag{12}
+\]
+
+Masukkan (11) ke (12):
+\[
+Q_{\text{isotermal}}=12042{,}78~\text{J}.
+\tag{13}
+\]
+
+Analisis proses isokhorik (B ke C):
+\[
+\Delta V=0,
+\]
+\[
+V_a=V_b.
+\tag{14}
+\]
+\[
+Q_{\text{tot}}=Q_{\text{isokhorik}}+Q_{\text{isotermal}}.
+\]
+
+Masukkan (3) dan (13) untuk mencari $Q$ isokhorik:
+\[
+80000=Q_{\text{isokhorik}}+12042{,}78,
+\]
+\[
+Q_{\text{isokhorik}}=67957{,}22~\text{J}.
+\tag{15}
+\]
+
+Persamaan gas ideal. Karena berlaku (14), maka kita samakan menjadi $V$:
+\[
+P_bV=nRT_b,
+\]
+\[
+P_cV=nRT_c,
+\]
+\[
+\frac{P_b}{T_b}=\frac{P_c}{T_c}.
+\tag{16}
+\]
+
+Masukkan (5) ke (16):
+\[
+\frac{P_b}{T_b}=\frac{P_a}{T_c}.
+\tag{17}
+\]
+
+Masukkan (9) ke (17):
+\[
+\frac{P_b}{T_b}=\frac{5P_b}{T_c},
+\]
+\[
+T_c=5T_b,
+\]
+\[
+T_b=T_a=300~\text{K},
+\tag{18}
+\]
+\[
+T_c=5T_a=5\cdot 300=1500~\text{K}.
+\tag{19}
+\]
+
+Mencari $C_v$:
+\[
+Q_{\text{isokhorik}}=\Delta U+W;
+\]
+karena pada isokhorik $W=0$, maka
+\[
+Q_{\text{isokhorik}}\equiv \Delta U.
+\tag{20}
+\]
+
+Mencari $\Delta U$:
+\[
+Q=n\cdot C_v\cdot \Delta T.
+\tag{21}
+\]
+
+Masukkan (18), (19), (20) ke (21):
+\[
+\Delta U=n\cdot C_v\cdot \Delta T,
+\]
+\[
+\Delta U=n\cdot C_v\cdot (T_c-T_b),
+\]
+\[
+67957{,}22=3\cdot C_v\cdot (1500-300),
+\]
+\[
+C_v=18{,}88.
+\tag{22}
+\]
+
+Mencari Gamma ($\gamma$):
+\[
+\gamma=\frac{C_p}{C_v}.
+\tag{23}
+\]
+
+Rumus $C_p$:
+\[
+C_p=C_v+R.
+\tag{24}
+\]
+
+Masukkan (22) dan (24) ke (23):
+\[
+\gamma=\frac{C_v+R}{C_v},
+\]
+\[
+\gamma=\frac{18{,}88+8{,}314}{18{,}88},
+\]
+\[
+\gamma=1{,}44.
+\]
+
+\jawaban{\gamma=1{,}44}
+
+% =========================================================
+\newpage
+\section*{Soal 4}
+\textbf{(20 menit)} Tinjau sebuah molekul oksigen melakukan gerak translasi pada temperatur $T=17\,^\circ\text{C}$, hitunglah:
+\begin{enumerate}[label=\alph*.]
+\item $v_{rms}$ dan $EK$ rata-ratanya;
+\item Jika molekul oksigen tersebut mengembang secara adiabatik, berapa kali volume awalkah ekspansi yang harus dilakukannya agar $v_{rms}$ molekul berkurang menjadi $2/3$ kalinya.
+\end{enumerate}
+
+\vspace{0.5cm}
+\diketahui
+
+\[
+T=17^\circ\text{C}=290~\text{K}
+\tag{1}
+\]
+\[
+n=1
+\tag{2}
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+Teori Ekipartisi:
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.4\textwidth]{Gambar/4 termo 2024.png}
+\end{figure}
+
+\textbf{A.}
+
+Tinjau energi dalam ($U$):
+\[
+U=\frac{3}{2}kT
+\tag{1a}
+\]
+\[
+(\text{Sumbu }x=\tfrac{1}{2}kT;\ \text{sumbu }y=\tfrac{1}{2}kT;\ \text{sumbu }z=\tfrac{1}{2}kT)
+\]
+
+Tinjau energi kinetik rata-rata (partikel):
+\[
+E_k=\frac{1}{2}m_0v_{rms}^2
+\tag{2a}
+\]
+
+Hubungkan energi dalam dan energi rata-rata:
+\[
+\frac{1}{2}m_0v_{rms}^2=\frac{3}{2}kT,
+\]
+\[
+v_{rms}=\sqrt{\frac{3kT}{m_0}}.
+\tag{3a}
+\]
+
+Mencari massa partikel ($m_0$):
+\[
+m=m_0N_A;
+\]
+\[
+N_A=6{,}022\times 10^{26}~\text{partikel},
+\]
+\[
+m_0=\frac{m}{N_A}=n\frac{M_r}{N_A}=5{,}31\times 10^{-26}~\text{kg}.
+\tag{4a}
+\]
+
+Masukkan (1) dan (4a) ke (3a):
+\[
+v_{rms}=\sqrt{\frac{3\cdot 1{,}38\times 10^{-23}\cdot 290}{5{,}31\times 10^{-26}}}=475{,}25~\frac{\text{m}}{\text{s}}.
+\tag{5a}
+\]
+
+Masukkan (5a) ke (2a) untuk mencari $E_k$ rata-rata:
+\[
+E_k=\frac{1}{2}m_0v_{rms}^2,
+\]
+\[
+E_k=\frac{1}{3}\cdot 5{,}31\times 10^{-26}\cdot 475{,}25=5{,}997\times 10^{-21}~\text{J}.
+\]
+
+\textbf{B.}
+
+Diketahui:
+\[
+\frac{v_{rms1}}{v_{rms2}}=\frac{3}{2}.
+\tag{1b}
+\]
+
+Karena adiabatis, maka berlaku:
+\[
+P_1V_1^\gamma=P_2V_2^\gamma.
+\tag{2b}
+\]
+
+Persamaan gas ideal:
+\[
+P_1=\frac{nRT_1}{V_1},
+\tag{3b}
+\]
+\[
+P_2=\frac{nRT_2}{V_2}.
+\tag{4b}
+\]
+
+Masukkan (3b) dan (4b) ke (2b):
+\[
+\frac{nRT_1}{V_1}V_1^\gamma=\frac{nRT_2}{V_2}V_2^\gamma,
+\]
+\[
+T_1V_1^{\gamma-1}=T_2V_2^{\gamma-1},
+\]
+\[
+\frac{T_1}{T_2}=\frac{V_2^{\gamma-1}}{V_1^{\gamma-1}}.
+\tag{5b}
+\]
+
+Mencari hubungan $T$ dan $v_{rms}$ dari (3a):
+\[
+v_{rms}=\sqrt{\frac{3kT}{m_0}}.
+\]
+Kita dapat perbandingan
+\[
+v_{rms}\propto \sqrt{T}.
+\]
+Kita ubah bentuk supaya cocok dengan (1b):
+\[
+\sqrt{\frac{T_1}{T_2}}=\frac{v_{rms1}}{v_{rms2}},
+\]
+\[
+\frac{T_1}{T_2}=\frac{v_{rms1}^2}{v_{rms2}^2}.
+\]
+
+Masukkan (1b):
+\[
+\frac{v_{rms1}^2}{v_{rms2}^2}=\frac{3^2}{2^2}=\frac{9}{4},
+\]
+\[
+\frac{T_1}{T_2}=\frac{9}{4}.
+\tag{6b}
+\]
+
+Masukkan (6b) ke (5b):
+\[
+\frac{9}{4}=\frac{V_2^{\gamma-1}}{V_1^{\gamma-1}};
+\]
+\[
+\gamma=1{,}4\ \text{(Diatomik)}.
+\]
+
+Mencari perbandingan $V$:
+\[
+\frac{V_2}{V_1}=7{,}6.
+\]
+
+\jawaban{v_{rms}=475{,}25~\frac{\text{m}}{\text{s}},\quad E_k=5{,}997\times 10^{-21}~\text{J},\quad \frac{V_2}{V_1}=7{,}6}

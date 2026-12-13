@@ -1,0 +1,365 @@
+\chapter{Elektrodinamika ONMIPA Wilayah 2021}
+
+% =========================================================
+\section*{Soal 6 (Hari Pertama)}
+\textbf{(15 menit)} Tinjau sebuah bola pejal konduktor berjari-jari $R$ dan memiliki muatan total sebesar $Q$. Jika titik A berada di dalam bola pada jarak $0{,}5R$ dari pusat bola, tentukanlah:
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.3\textwidth]{Gambar/1 elektro 2021.png}
+\end{figure}
+
+\begin{enumerate}[label=\alph*.]
+\item Kuat medan listrik di pusat bola,
+\item Beda potensial listrik antara titik A dengan titik pusat bola.
+\end{enumerate}
+
+\vspace{0.5cm}
+\diketahui
+\[
+R\;(\text{jari-jari}),
+\]
+\[
+Q\;(\text{total muatan}),
+\]
+\[
+r=\frac{1}{2}R.
+\]
+\[
+E\;(\text{medan listrik})\text{ pada pusat bola}=?
+\]
+\[
+\Delta V\;(\text{beda potensial})\text{ antara titik A dan pusat bola}=?
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+\textbf{a.)}
+
+Rumus Gauss:
+\[
+\oint E\,d\vec{A}=\frac{Q_{\text{dalam}}}{\varepsilon_0}.
+\]
+Pada kasus ini (bola konduktor) muatan bebas akan mencari keadaan setimbang yang mana itu berada di permukaan bola. (Kondisi ini berlaku untuk konduktor dalam keadaan elektrostatis.)
+\[
+\text{Jadi, }Q_{\text{dalam}}=0,\text{ maka}
+\]
+\[
+E(4\pi r^2)=\frac{0}{\varepsilon_0},
+\]
+\[
+E=0.
+\tag{1}
+\]
+
+\textbf{b.)}
+
+Rumus beda potensial:
+\[
+\Delta V=-\int \vec{E}\,dl.
+\]
+Masukkan (1):
+\[
+\Delta V=-\int 0\,dl,
+\]
+\[
+\Delta V=0.
+\]
+
+\jawaban{E_{\text{pusat}}=0,\qquad \Delta V_{A\to\text{pusat}}=0}
+
+% =========================================================
+\newpage
+\section*{Soal 7 (Hari Pertama)}
+\textbf{(15 menit)} Dua buah kawat berbentuk lingkaran masing-masing berjari-jari $R$ dan dialiri arus listrik $I$ disusun saling tegak lurus seperti tampak pada gambar. Tentukan besarnya kuat medan magnet di titik pusat $O$.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.4\textwidth]{Gambar/2,2 elektro 2021.png}
+\end{figure}
+
+\vspace{0.5cm}
+\diketahui
+\[
+R\;(\text{jari-jari}),\quad I\;(\text{arus listrik}).
+\]
+\[
+B\;(\text{medan magnet})\text{ di titik }O=?
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+Rumus $B$ di pusat lingkaran:
+\[
+B=\frac{\mu_0 I}{2R}.
+\tag{1}
+\]
+
+Arah $B$ diilustrasikan sebagai berikut ($B_1=$ medan magnet circle 1; $B_2=$ medan magnet circle 2).
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.3\textwidth]{Gambar/2 elektro 2021.png}
+\end{figure}
+
+Kedua kumparan tersusun saling tegak lurus sehingga arah medan magnet yang dihasilkan pada pusat lingkaran juga saling tegak lurus. Oleh karena itu, resultan medan magnet dihitung menggunakan penjumlahan vektor.
+
+Mencari $B_{\text{tot}}$ memakai rumus Pythagoras:
+\[
+B_{\text{tot}}=\sqrt{B_1^2+B_2^2},
+\]
+\[
+B_{\text{tot}}=B\sqrt{2}.
+\tag{2}
+\]
+
+Masukkan (2) ke (1), maka akan ditemukan nilai dari $B_{\text{tot}}$:
+\[
+B_{\text{tot}}=\frac{\mu_0 I}{2R}\sqrt{2},
+\]
+\[
+B_{\text{tot}}=\frac{\mu_0 I}{\sqrt{2}\,R}.
+\]
+
+\jawaban{B_{\text{tot}}=\frac{\mu_0 I}{\sqrt{2}\,R}}
+
+% =========================================================
+\newpage
+\section*{Soal 8 (Hari Pertama)}
+\textbf{(20 menit)} Jika potensial listrik dalam suatu daerah dapat dinyatakan oleh persamaan:
+\[
+V(x,y,z)=
+\begin{cases}
+0, & x<-a,\\[4pt]
+-\dfrac{E_0 a}{2}\left(1+\dfrac{x}{a}+\dfrac{1}{\pi}\sin\left(\dfrac{\pi x}{a}\right)\right), & -a\le x\le a,\\[10pt]
+-E_0 a, & x>a.
+\end{cases}
+\]
+
+Maka vektor medan listrik di titik $x=1/2$ adalah\ldots
+
+\vspace{0.5cm}
+\diketahui
+\[
+V(x,y,z)\equiv
+\begin{cases}
+0, & x<-a,\\[4pt]
+-\dfrac{E_0 a}{2}\left(1+\dfrac{x}{a}+\dfrac{1}{\pi}\sin\left(\dfrac{\pi x}{a}\right)\right), & -a<x<a,\\[10pt]
+-E_0 a, & x>a.
+\end{cases}
+\]
+\[
+\vec{E}\;(\text{medan listrik})\text{ di }\left(x=\frac{a}{2}\right)=?
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+Karena yang dicari ialah $x=\frac{a}{2}$, maka kita mengambil rumus untuk range $-a<x<a$:
+\[
+V(x)=-\frac{E_0 a}{2}\left(1+\frac{x}{a}+\frac{1}{\pi}\sin\left(\frac{\pi x}{a}\right)\right).
+\tag{1}
+\]
+
+Untuk mencari $E$ (medan listrik), kita menggunakan rumus:
+\[
+\vec{E}=-\nabla V,
+\]
+di mana
+\[
+-\nabla V=-\left(\frac{\partial V}{\partial x}\hat{i}+\frac{\partial V}{\partial y}\hat{j}+\frac{\partial V}{\partial z}\hat{k}\right).
+\]
+Karena kita hanya mencari pada sumbu $x$, maka
+\[
+\vec{E}=-\frac{\partial V}{\partial x}\hat{i},
+\]
+atau
+\[
+E(x)=-\frac{\partial V}{\partial x}\hat{i}.
+\tag{2}
+\]
+
+Masukkan (1) ke (2):
+\[
+E(x)=\frac{E_0 a}{2}\left(\frac{1}{a}+\frac{1}{a}\cos\left(\frac{\pi x}{a}\right)\right)\hat{i}.
+\]
+Masukkan nilai $x$ yang dicari ($x=\frac{a}{2}$):
+\[
+E\left(\frac{a}{2}\right)=\frac{E_0}{2}\left(1+\cos\left(\frac{\pi}{2}\right)\right)\hat{i}.
+\]
+Karena $\cos\left(\frac{\pi}{2}\right)=\cos 90^\circ=0$, maka
+\[
+E\left(\frac{a}{2}\right)=\frac{1}{2}E_0.
+\]
+
+\jawaban{E\left(\frac{a}{2}\right)=\frac{E_0}{2}}
+
+% =========================================================
+\newpage
+\section*{Soal 9 (Hari Pertama)}
+\textbf{(20 menit)} Diketahui sebuah elektron bergerak di dalam medan magnet. Jika medan magnet $\vec{B}=2\hat{i}+3\hat{j}+4\hat{k}$ ini mempercepat elektron tersebut hingga menjadi $\vec{a}=c\hat{i}+\hat{j}-\hat{k}$, maka tentukanlah nilai $c$.
+
+\vspace{0.5cm}
+\diketahui
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.4\textwidth]{Gambar/4 elektro 2021.png}
+\end{figure}
+
+\[
+\vec{B}=2\hat{i}+3\hat{j}+\hat{k}.
+\tag{1}
+\]
+\[
+\vec{a}=c\hat{i}+\hat{j}-\hat{k}.
+\tag{2}
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+Kita cari hubungan antara $\vec{a}$ (percepatan) dengan $\vec{B}$ (medan magnet).
+
+Rumus Gaya Newton:
+\[
+\vec{F}=m\vec{a}.
+\tag{3}
+\]
+Dari (3) dapat diketahui bahwa hubungan $\vec{F}$ dan $\vec{a}$ sejajar ($\vec{F}\parallel\vec{a}$).
+
+Rumus Gaya Lorentz:
+\[
+\vec{F}=q(\vec{v}\times\vec{B}).
+\tag{4}
+\]
+Dari (4) dapat diketahui bahwa hubungan $\vec{F}$ dan $\vec{B}$ tegak lurus ($\vec{F}\perp\vec{B}$).
+
+Dari (3) dan (4) bisa kita simpulkan bahwa hubungan antara $\vec{a}$ dan $\vec{B}$ ialah tegak lurus ($\vec{a}\perp\vec{B}$).
+
+Karena hubungan $\vec{a}$ dan $\vec{B}$ ialah tegak lurus, maka berlaku
+\[
+\vec{a}\cdot\vec{B}=0.
+\]
+Masukkan nilai dari (1) dan (2):
+\[
+(c,1,-1)\cdot(2,3,4)=0.
+\tag{5}
+\]
+Karena berlaku $A\cdot B=(A_xB_x+A_yB_y+A_zB_z)$, maka (5) menjadi
+\[
+2c+3-4=0,
+\]
+\[
+2c=1,
+\]
+\[
+c=\frac{1}{2}.
+\]
+
+\jawaban{c=\frac{1}{2}}
+
+% =========================================================
+\newpage
+\section*{Soal 10 (Hari Pertama)}
+\textbf{(20 menit)} Sebuah partikel bermuatan $q$ bergerak dengan kecepatan $v$ dalam arah yang sejajar dengan sebuah kawat yang memiliki rapat muatan per satuan panjang $\lambda$. Kawat tersebut juga berarus listrik $I$ seperti tampak pada gambar. Agar bentuk lintasan partikel tetap lurus sejajar dengan kawat dan berjarak $r$, berapakah besar kecepatan partikel tersebut? Nyatakan $v$ dalam $\lambda$, $c$, dan $I$, dengan $c$ adalah kecepatan cahaya di ruang hampa.
+
+\vspace{0.5cm}
+\diketahui
+
+\[
+q,\ v,\ r,\ I,\ \lambda.
+\]
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.4\textwidth]{Gambar/5 elektro 2021.png}
+\end{figure}
+
+Agar lintasan partikel tetap terjaga maka $v(\lambda,c,I)=?$
+
+\vspace{0.5cm}
+\penyelesaian
+
+Supaya lintasan terjaga gaya mendekat dan menjauh partikel terhadap kawat harus sama.
+
+Karena kawat bermuatan positif ($+$), maka $F_e$ (gaya listrik) ke arah menjauh.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.4\textwidth]{Gambar/5,2 elektro 2021.png}
+\end{figure}
+
+Dan karena kawat dialiri $I$, maka ada $F_B$ (gaya magnet) yang terjadi.
+
+Kita mencari medan listrik terlebih dahulu.
+
+Menghitung medan listrik untuk partikel dan kawat lurus dengan rapat muatan $\lambda$:
+\[
+E=\frac{\lambda}{2\pi\varepsilon_0 r}.
+\tag{1}
+\]
+
+Menghitung gaya listrik pada partikel:
+\[
+F_E=qE,
+\]
+\[
+F_E=q\frac{\lambda}{2\pi\varepsilon_0 r}.
+\tag{2}
+\]
+
+Mencari medan magnet:
+
+\[
+B=\frac{\mu_0 I}{2\pi r}.
+\tag{3}
+\]
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.5\textwidth]{Gambar/5,3 elektro 2021.png}
+\end{figure}
+
+Dari gambar dapat diketahui bahwa perputaran medan magnet ($B$) tegak lurus dengan $v$ ($B\perp v$).
+
+Mencari gaya magnet:
+\[
+F_B=q(v\times B).
+\]
+Karena $B\perp v$,
+\[
+F_B=qvB\sin\theta,
+\]
+nilai $\theta=90$ derajat,
+\[
+F_B=qvB.
+\]
+Masukkan (3):
+\[
+F_B=qv\frac{\mu_0 I}{2\pi r}.
+\tag{4}
+\]
+
+Karena yang dicari ialah partikel bergerak lurus, maka
+\[
+F_E=F_B.
+\]
+($F_E$ arah menjauhi kawat, $F_B$ sebaliknya.)
+
+Masukkan (2) dan (4):
+\[
+q\frac{\lambda}{2\pi\varepsilon_0 r}=qv\frac{\mu_0 I}{2\pi r},
+\]
+\[
+v=\frac{\lambda}{\varepsilon_0\mu_0 I}.
+\tag{5}
+\]
+Karena $c=\dfrac{1}{\sqrt{\mu_0\varepsilon_0}}$ (kecepatan ruang hampa), maka
+\[
+v=\frac{\lambda c^2}{I}.
+\]
+
+\jawaban{v=\frac{\lambda c^2}{I}}

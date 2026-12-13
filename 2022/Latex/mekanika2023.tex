@@ -1,0 +1,293 @@
+\chapter{Mekanika ONMIPA Wilayah 2023}
+
+% =========================================================
+\section*{Soal 1}
+\textbf{(10 menit)} Diketahui sebuah kuantitas fisis dinyatakan dengan $P=\frac{dQ}{dx}$ di mana $P$ dan $x$ masing-masing berdimensi gaya dan panjang. Jika $M$, $L$, dan $T$ berturut-turut adalah dimensi massa, panjang, dan waktu, tentukan dimensi $Q$ dinyatakan dalam $M$, $L$, $T$.
+
+\vspace{0.5cm}
+\diketahui
+
+\[
+P=\text{gaya},
+\]
+\[
+x=\text{panjang},
+\]
+\[
+M=\text{massa},
+\]
+\[
+L=\text{panjang},
+\]
+\[
+T=\text{waktu}.
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+\[
+P=\frac{dQ}{dx},
+\]
+\[
+dQ=P\cdot dx,
+\]
+\[
+Q=P\cdot x,
+\]
+\[
+Q=\text{gaya}\cdot\text{panjang}.
+\]
+
+Gaya $F=m\cdot a$:
+\[
+F=m\cdot a,
+\]
+\[
+F=m\cdot\frac{v}{t}.
+\]
+Karena $v=x/t$:
+\[
+v=\frac{L}{T}\;(\text{dimensi}),
+\]
+\[
+F=M\cdot\frac{L}{T}\;(\text{dimensi}),
+\]
+\[
+F=M\cdot L/T^2.
+\]
+Karena
+\[
+Q=\text{gaya}\cdot\text{panjang},
+\]
+\[
+Q=M\cdot\frac{L}{T^2}\cdot L.
+\]
+Jadi
+\[
+Q=\frac{ML^2}{T^2}.
+\]
+
+\jawaban{[Q]=\frac{ML^2}{T^2}}
+
+% =========================================================
+\newpage
+\section*{Soal 2}
+\textbf{(10 menit)} Sebuah benda dengan massa $m$ yang bergerak dengan orbit melingkar berjejari $r$ mengelilingi bumi dengan jejari $R$ dan massa $M$. Tentukan periode ($T$) gerakan benda tersebut (dinyatakan dalam parameter yang diketahui di atas).
+
+\vspace{0.5cm}
+\diketahui
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.6\textwidth]{Gambar/2 mekanika 2023.png}
+\end{figure}
+
+Massa benda $=m$,
+
+Jarak benda $=r$,
+
+Jari-jari bumi $=R$,
+
+Massa bumi $=M$,
+
+Tentukan $T=?$
+
+\vspace{0.5cm}
+\penyelesaian
+
+Ilustrasi pada benda $m$:
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.3\textwidth]{Gambar/2,2 mekanika 2023.png}
+\end{figure}
+
+\[
+\sum F=0,
+\]
+\[
+F_{\text{grav}}-F_{\text{centrifugal}}=0,
+\]
+\[
+F_{\text{grav}}=F_{\text{fg}},
+\]
+\[
+\frac{GMm}{r^2}=m\omega^2r.
+\]
+\[
+\frac{GMm}{r^2}=\frac{m(2\pi)^2}{T^2}r,
+\]
+\[
+\frac{GMm}{r^2}=\frac{m4\pi^2}{T^2}r,
+\]
+\[
+T^2=\frac{4\pi^2}{GM}r^3,
+\]
+\[
+T=2\pi r\sqrt{\frac{r}{GM}}.
+\]
+
+\jawaban{T=2\pi r\sqrt{\frac{r}{GM}}}
+
+% =========================================================
+\newpage
+\section*{Soal 3}
+\textbf{(15 menit)} Pada sistem bidang miring, dengan sudut kemiringan $\theta$, pada saat benda mulai bergerak berlaku $\theta=\theta_f$. Tentukan koefisien gesekan statis $\mu_s$ dinyatakan dalam $\theta_f$.
+
+\vspace{0.5cm}
+\diketahui
+
+\[
+\theta,\ \theta_f.
+\]
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.5\textwidth]{Gambar/3 mekanika 2023.png}
+\end{figure}
+
+\vspace{0.5cm}
+\penyelesaian
+
+Gaya acuan $x$:
+\[
+\sum F_x=0,
+\]
+\[
+W\sin\theta-f=0,
+\]
+\[
+W\sin\theta=f.
+\]
+Karena $f=\mu_s\cdot N$:
+\[
+\text{Karena }W=m\cdot g,
+\]
+\[
+mg\sin\theta=\mu_s N.
+\]
+
+Gaya acuan $y$:
+\[
+\sum F_y=0,
+\]
+\[
+W\cos\theta-N=0,
+\]
+\[
+W\cos\theta=N,
+\]
+\[
+mg\cos\theta=N.
+\]
+
+Gaya statis:
+\[
+F\le f,
+\]
+\[
+W\sin\theta\le \mu_s N.
+\]
+Karena $mg\cos\theta=N$:
+\[
+W\sin\theta\le \mu_s\,mg\cos\theta,
+\]
+\[
+mg\sin\theta\le \mu_s\,mg\cos\theta,
+\]
+\[
+\sin\theta\le \mu_s\cos\theta,
+\]
+\[
+\mu_s\ge \tan\theta.
+\]
+Pada saat mulai bergerak:
+\[
+\mu_s=\tan\theta_f.
+\]
+
+\jawaban{\mu_s=\tan\theta_f}
+
+% =========================================================
+\newpage
+\section*{Soal 4}
+\textbf{(20 menit)} Dua gaya horizontal $\vec{F}_1$ dan $\vec{F}_2$ bekerja pada sebuah piringan bermassa $4$ kg dan meluncur di atas permukaan es yang licin di mana permukaan es tersebut dapat digambarkan sebagai sistem koordinat-$xy$. Gaya $\vec{F}_1$ sebesar $6$ N arahnya ke $+x$. Sedangkan gaya $\vec{F}_2$ besarnya $8$ N. Gambar di samping memberikan komponen arah $x$ dari kecepatan piringan ($v_x$) sebagai fungsi dari waktu $t$ selama meluncur. Tentukan nilai cosinus sudut antara arah tetap dari gaya $\vec{F}_1$ dan $\vec{F}_2$.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.35\textwidth]{Gambar/4,3 mekanika 2023.png}
+\end{figure}
+
+\vspace{0.5cm}
+\diketahui
+
+\[
+\text{Massa}=4~\text{kg},
+\]
+\[
+F_1=6~\text{N},
+\]
+\[
+F_2=8~\text{N},
+\]
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.4\textwidth]{Gambar/4 mekanika 2023.png}
+\end{figure}
+
+\[
+\cos\theta=?
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+Karena hanya diketahui data dari sumbu $x$, maka kita menggunakan Rumus Hukum 2 Newton:
+\[
+\sum F_x=m\cdot a,
+\]
+
+\[
+F_1+F_2\cos\theta=m\cdot a.
+\tag{1}
+\]
+
+$F\cos\theta$ dicari dari\\
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.4\textwidth]{Gambar/4,2 mekanika 2023.png}
+\end{figure}
+
+Mencari $a$ dari grafik pada soal:
+\[
+a=\frac{v}{t},
+\]
+\[
+a=\frac{\Delta v}{\Delta t},
+\]
+\[
+a=\frac{5-(-4)}{3}=\frac{9}{3}=3.
+\tag{2}
+\]
+
+Masukkan (2) ke (1):
+\[
+F_1+F_2\cos\theta=m\cdot a,
+\]
+\[
+6+8\cos\theta=4\cdot 3,
+\]
+\[
+6+8\cos\theta=12,
+\]
+\[
+8\cos\theta=6,
+\]
+\[
+\cos\theta=\frac{6}{8}=\frac{3}{4}.
+\]
+
+\jawaban{\cos\theta=\frac{3}{4}}
