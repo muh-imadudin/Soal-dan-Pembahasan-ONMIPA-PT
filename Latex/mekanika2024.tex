@@ -1,0 +1,431 @@
+\chapter{Mekanika ONMIPA Wilayah 2024}
+
+% =========================================================
+\section*{Soal 1}
+\textbf{(10 menit)} Sebuah partikel bermassa $m$ berada pada suatu potensial satu dimensi $U(x)$ yang dirumuskan sebagai
+\[
+U(x)=\frac{4}{x^3}-\frac{1}{x^2}.
+\]
+Partikel tersebut melakukan gerak osilasi kecil di sekitar posisi kesetimbangannya. Besar kuadrat kecepatan sudut osilasi partikel tersebut adalah \ldots
+
+\vspace{0.5cm}
+\diketahui
+
+\[
+U(x)=\frac{4}{x^3}-\frac{1}{x^2}
+\tag{1}
+\]
+Posisi kesetimbangan.
+
+\[
+\omega^2 = ?
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+Rumus kecepatan sudut:
+\[
+\omega=\sqrt{\frac{k}{m}}
+\]
+sehingga
+\[
+\omega^2=\frac{k}{m}.
+\tag{2}
+\]
+
+Mencari $k$ dari rumus potensial ($U$) untuk pendekatan osilasi harmonik:
+\[
+U=\frac{1}{2}kx^2.
+\]
+Kita diferensialkan:
+\[
+dU=\frac{1}{2}kx^2\,dx,
+\qquad
+\frac{dU}{dx}=kx,
+\]
+dan
+\[
+\frac{d^2U}{dx^2}=k.
+\tag{3}
+\]
+
+Karena persamaan (1) dan (3) sama-sama menyatakan fungsi potensial terhadap $x$, kita samakan bentuknya:
+\[
+U=4x^{-3}-x^{-2}.
+\]
+Turunan pertama:
+\[
+\frac{dU}{dx}=-12x^{-4}+2x^{-3}.
+\tag{4}
+\]
+Turunan kedua:
+\[
+\frac{d^2U}{dx^2}=48x^{-5}-6x^{-4}.
+\tag{5}
+\]
+
+Substitusikan persamaan (3) dan (5):
+\[
+48x^{-5}-6x^{-4}=k.
+\tag{6}
+\]
+
+Karena posisi setimbang, maka berlaku
+\[
+\frac{dU}{dx}=0.
+\tag{7}
+\]
+Substitusi persamaan (4) ke persamaan (7):
+\[
+-12x^{-4}+2x^{-3}=0,
+\]
+sehingga
+\[
+x_{\text{setimbang}}=6.
+\tag{8}
+\]
+
+Masukkan persamaan (8) ke persamaan (6):
+\[
+48\cdot 6^{-5}-6\cdot 6^{-4}=k,
+\]
+maka
+\[
+k=\frac{1}{648}.
+\tag{9}
+\]
+
+Masukkan persamaan (9) ke persamaan (2) untuk mencari $\omega$:
+\[
+\omega^2=\frac{k}{m}
+\]
+\jawaban{\omega^2=\frac{1}{648m}}
+
+% =========================================================
+\newpage
+\section*{Soal 2}
+\textbf{(20 menit)} Sebuah satelit kecil bermassa $m$ mengorbit di sekitar planet bola bermassa $M$ berjari-jari $R$. Diketahui satelit tersebut berada pada jarak terdekat dari planet ketika ketinggiannya dari permukaan planet sama dengan $R$ dan kecepatannya sama dengan $v_a$. Ketika satelit tersebut berada pada jarak terjauh dari planet, tentukan kecepatan satelit tersebut (dinyatakan dalam besaran-besaran di atas).
+
+\vspace{0.5cm}
+\diketahui
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.7\textwidth]{Gambar/2 mekanika 2024.png}
+\end{figure}
+
+\[
+\begin{aligned}
+&m &&\text{(massa satelit)},\\
+&M &&\text{(massa planet)},\\
+&R &&\text{(jari-jari planet)},\\
+&\text{jarak satelit pada posisi terdekat}=R,\\
+&v_a &&\text{(kecepatan satelit pada posisi terdekat)},\\
+&G &&\text{(konstanta gravitasi)},\\
+&v_b &&\text{(kecepatan satelit pada posisi terjauh)}.
+\end{aligned}
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+Hukum kekekalan energi dan kekekalan momentum sudut.
+
+Kekekalan energi mekanik:
+\[
+\sum E_{ma}=\sum E_{mb}.
+\]
+Karena $\sum E_{ma}=\sum E_{ka}+\sum E_{pa}$, maka
+\[
+\sum E_{ka}+\sum E_{pa}
+=
+\sum E_{kb}+\sum E_{pb}.
+\tag{1}
+\]
+
+Energi kinetik dan potensial:
+\[
+\sum E_k=\frac{1}{2}mv^2,
+\tag{2}
+\]
+\[
+\sum E_p=-\frac{GMm}{r}.
+\tag{3}
+\]
+
+Masukkan persamaan (2) dan (3) ke persamaan (1):
+\[
+\frac{1}{2}mv_a^2-\frac{GMm}{2R}
+=
+\frac{1}{2}mv_b^2-\frac{GMm}{r_b},
+\]
+sehingga
+\[
+v_a^2-\frac{GM}{R}
+=
+v_b^2-\frac{2GM}{r_b}.
+\tag{4}
+\]
+
+Rumus momentum sudut:
+\[
+L=I\omega.
+\tag{5}
+\]
+Karena
+\[
+v=\omega R
+\qquad\Longrightarrow\qquad
+\omega=\frac{v}{R},
+\tag{6}
+\]
+dan untuk rumus inersia benda mengorbit
+\[
+I=mR^2,
+\tag{7}
+\]
+maka dengan memasukkan persamaan (6) dan (7) ke persamaan (5):
+\[
+L=\frac{mR^2v}{R}=mRv.
+\tag{8}
+\]
+
+Berlaku kekekalan momentum sudut:
+\[
+\sum L_a=\sum L_b.
+\tag{9}
+\]
+Masukkan persamaan (8) ke persamaan (9):
+\[
+m(2R)v_a=mr_bv_b,
+\]
+sehingga
+\[
+\frac{2Rv_a}{v_b}=r_b.
+\tag{10}
+\]
+
+Substitusikan persamaan (10) ke persamaan (4):
+\[
+v_a^2-\frac{GM}{R}
+=
+v_b^2-\frac{2GMv_b}{2Rv_a},
+\]
+atau
+\[
+v_a^2-\frac{GM}{R}
+=
+v_b^2-\frac{GMv_b}{Rv_a}.
+\]
+
+Diubah menjadi bentuk persamaan:
+\[
+0=v_b^2-\frac{GMv_b}{Rv_a}
+-\left(v_a^2-\frac{GM}{R}\right).
+\tag{11}
+\]
+Dengan mengelompokkan suku:
+\[
+v_b^2-v_a^2-\frac{GM}{R}
+\left(\frac{v_b}{v_a}-1\right)=0,
+\]
+\[
+v_b^2-v_a^2-\frac{GM}{Rv_a}(v_b-v_a)=0.
+\]
+
+Karena
+\[
+v_b^2-v_a^2=(v_b-v_a)(v_b+v_a),
+\]
+maka
+\[
+(v_b-v_a)(v_b+v_a)
+-\frac{GM}{Rv_a}(v_b-v_a)=0,
+\]
+\[
+(v_b-v_a)\left(v_b+v_a-\frac{GM}{Rv_a}\right)=0.
+\]
+
+Dari persamaan di atas didapat solusi:
+\[
+v_b-v_a=0
+\qquad\Longrightarrow\qquad
+v_b=v_a,
+\]
+atau
+\[
+v_b+v_a-\frac{GM}{Rv_a}=0
+\qquad\Longrightarrow\qquad
+v_b=\frac{GM}{Rv_a}-v_a.
+\]
+
+Dan karena dari energi kinetik posisi $a$ dan $b$ berubah, maka $v_b\ne v_a$. Jawaban yang dipilih pada naskah:
+\jawaban{v_b=\frac{GM}{Rv_a}-v_a}
+
+% =========================================================
+\newpage
+\section*{Soal 3}
+\textbf{(20 menit)} Seorang penerjun payung bermassa total 100 kg melompat dari suatu pesawat pada ketinggian 4000 meter di atas permukaan tanah. Penerjun payung tersebut jatuh ke bawah karena gravitasi bumi disertai dengan gaya hambatan udara ke atas sehingga mulai pada ketinggian sekitar 3400 meter kecepatannya telah mencapai nilai kecepatan terminal yang konstan sebesar 180 km/jam. Percepatan gravitasi bumi bernilai $g=9{,}8~\si{m/s^2}$. Pada saat kecepatan penerjun tersebut mencapai kecepatan terminal, besar gaya hambatan udara pada penerjun tersebut adalah \ldots N.
+
+\vspace{0.5cm}
+\diketahui
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.7\textwidth]{Gambar/3 mekanika 2024.png}
+\end{figure}
+
+\[
+m=100~\si{kg},
+\]
+\[
+v_{\text{terminal}}=180~\si{km/jam}=50~\si{m/s},
+\]
+\[
+g=9{,}8~\si{m/s^2},
+\]
+\[
+F_{\text{drag}}=?
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+\begin{enumerate}[label=\Alph*.]
+    \item Sebelum mencapai $v_{\text{terminal}}$ berlaku:
+    \[
+    a>0.
+    \]
+    \item Sesudah mencapai $v_{\text{terminal}}$ berlaku:
+    \[
+    a=0,\qquad v=\text{konstan}.
+    \]
+\end{enumerate}
+
+Evaluasi gaya:
+\[
+\sum F=ma=mg
+\]
+\[
+W-F_{\text{drag}}=0
+\]
+\[
+W=F_{\text{drag}}
+\]
+\[
+F_{\text{drag}}=mg=100\cdot 9{,}8
+\]
+\jawaban{F_{\text{drag}}=980~\si{N}}
+
+% =========================================================
+\newpage
+\section*{Soal 4}
+\textbf{(20 menit)} Sebuah bola pejal seragam bermassa $m$ berjari-jari $R$ mula-mula diletakkan di puncak suatu bidang miring kasar, dengan sudut kemiringan bidang miring terhadap horizontal sama dengan $\theta$. Bola tersebut dilepas tanpa kecepatan awal, kemudian menggelinding murni tanpa selip menuruni bidang miring kasar tersebut. Momen inersia bola pejal seragam terhadap pusat massanya, $\frac{2}{5}mR^2$. Panjang lintasan bidang miring dari puncak hingga dasar bidang miring sama dengan $s$. Percepatan gravitasi sama dengan $g$. Tentukan waktu yang dibutuhkan bola untuk sampai di dasar bidang miring.
+
+\vspace{0.5cm}
+\diketahui
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.5\textwidth]{Gambar/4 mekanika 2024.png}
+\end{figure}
+
+\[
+m\;(\text{massa}),\quad
+R\;(\text{jari-jari}),\quad
+\theta\;(\text{sudut}),
+\]
+\[
+s\;(\text{panjang lintasan}),\quad
+g\;(\text{gravitasi}),
+\]
+\[
+I_{\text{bola}}=\frac{2}{5}mR^2,
+\tag{1}
+\]
+\[
+v_0=0,\qquad t=?
+\]
+
+Jika diperbesar dari pergerakan bola:
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.4\textwidth]{Gambar/4,2 mekanika 2024.png}
+\end{figure}
+
+\vspace{0.5cm}
+\penyelesaian
+
+Karena bola bergerak lurus berubah beraturan, maka kita menggunakan rumus GLBB:
+\[
+s=v_0t+\frac{1}{2}at^2.
+\]
+Karena $v_0=0$, maka
+\[
+s=0+\frac{1}{2}at^2,
+\]
+sehingga
+\[
+t=\sqrt{\frac{2s}{a}}.
+\tag{2}
+\]
+
+Mencari $a$ (percepatan) dari Hukum Translasi:
+\[
+\sum F=ma
+\]
+\[
+W\sin\theta-f_s=ma
+\]
+\[
+mg\sin\theta-f_s=ma.
+\tag{3}
+\]
+
+Mencari $f_s$ (gaya gesek) dari Hukum Rotasi:
+\[
+\sum\tau=I\alpha
+\]
+\[
+f_sR\sin\beta=\frac{Ia}{R}.
+\tag{4}
+\]
+
+Masukkan persamaan (1) ke persamaan (4):
+\[
+f_sR\sin\beta
+=
+\frac{\left(\frac{2}{5}mR^2\right)a}{R},
+\]
+\[
+f_s\sin\beta=\frac{2}{5}ma.
+\]
+
+Karena $\beta=90^\circ$, maka
+\[
+f_s=\frac{2}{5}ma.
+\tag{5}
+\]
+
+Masukkan persamaan (5) ke persamaan (3):
+\[
+mg\sin\theta-\frac{2}{5}ma=ma,
+\]
+\[
+g\sin\theta-\frac{2}{5}a=a,
+\]
+\[
+g\sin\theta=\frac{7}{5}a.
+\]
+Maka
+\[
+a=\frac{5}{7}g\sin\theta.
+\tag{6}
+\]
+
+Masukkan persamaan (6) ke persamaan (2) untuk mencari $t$:
+\[
+t=\sqrt{\frac{2s}{\frac{5}{7}g\sin\theta}}
+\]
+\jawaban{t=\sqrt{\frac{14s}{5g\sin\theta}}}

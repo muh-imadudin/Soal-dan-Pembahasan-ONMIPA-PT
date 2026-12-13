@@ -1,0 +1,242 @@
+\chapter{Termodinamika ONMIPA Wilayah 2022}
+
+% =========================================================
+\section*{Soal 1}
+\textbf{(15 menit)} Tinjau sebuah bejana berbentuk kubus dengan panjang sisinya $20$ cm, berisi gas H$_2$ pada suhu $300$ K. Setiap molekul H$_2$ terdiri dari dua atom hidrogen dengan massa masing-masing $1{,}66\times 10^{-24}$ gram. Jarak kedua atom H adalah $10^{-8}$ cm. Asumsikan gas berperilaku sebagai gas ideal. Abaikan derajat kebebasan vibrasi. Tentukan kecepatan rata-rata molekul H$_2$.
+
+\vspace{0.5cm}
+\diketahui
+
+\[
+L=20~\text{cm},
+\]
+\[
+T=300~\text{K},
+\]
+\[
+M=1{,}66\times 10^{-24}~\text{g},
+\]
+Jarak atom $=10^{-8}$~cm.
+
+Dicari kecepatan rata-rata molekul $=?$
+
+\vspace{0.5cm}
+\penyelesaian
+
+Rumus kelajuan rata-rata molekul gas (distribusi Maxwell-Boltzmann):
+\[
+\langle v\rangle=\sqrt{\frac{8RT}{\pi M_r}}=\sqrt{\frac{8kT}{\pi m}}.
+\]
+\[
+\langle v\rangle=\frac{\sqrt{8\times 1{,}38\times 10^{-23}\times 300}}{(3{,}14\times 3{,}32\times 10^{-27})}\approx 1{,}782\times 10^3~\frac{\text{m}}{\text{s}}.
+\]
+
+\jawaban{\langle v\rangle\approx 1{,}782\times 10^3~\frac{\text{m}}{\text{s}}}
+
+% =========================================================
+\newpage
+\section*{Soal 2}
+\textbf{(15 menit)} Tinjau suatu gas ideal yang terkompresi secara adiabatik dari $1$ atmosfer menjadi $10$ atmosfer dengan suhu awal $300$ K. Tentukan suhu akhir jika:
+\begin{enumerate}[label=\alph*.]
+\item gas tersebut adalah udara,
+\[
+(C_p=1{,}005~\text{kJ/kg}\cdot\text{K}\ \text{dan}\ C_v=0{,}718~\text{kJ/kg}\cdot\text{K}),
+\]
+\item gas tersebut adalah Helium,
+\[
+(C_p=5{,}1926~\text{kJ/kg}\cdot\text{K}\ \text{dan}\ C_v=3{,}1156~\text{kJ/kg}\cdot\text{K}).
+\]
+\end{enumerate}
+
+\vspace{0.5cm}
+\diketahui
+
+Adiabatis.
+
+\[
+P_1=1~\text{atm},
+\]
+\[
+P_2=10~\text{atm},
+\]
+\[
+T_1=300~\text{K},
+\]
+\[
+T_2=?
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+Rumus adiabatis:
+\[
+P_1V_1^\gamma=P_2V_2^\gamma.
+\tag{1}
+\]
+\[
+(\text{mono}:1{,}67;\ \text{diatomik}:1{,}4).
+\]
+
+Rumus gas ideal:
+\[
+PV=nRT,
+\]
+\[
+V=\frac{nRT}{P}.
+\tag{2}
+\]
+
+Substitusikan (1) dan (2):
+\[
+\frac{P_1(nR)^\gamma T_1^\gamma}{P_1^\gamma}=\frac{P_2(nR)^\gamma T_2^\gamma}{P_2^\gamma},
+\]
+\[
+P_1^{1-\gamma}T_1^\gamma=P_2^{1-\gamma}T_2^\gamma,
+\]
+\[
+T_2=T_1\left(\frac{P_1}{P_2}\right)^{\frac{1-\gamma}{\gamma}}.
+\]
+
+\textbf{a.)} Udara/O$_2$:
+\[
+T_2=300\left(\frac{1}{10}\right)^{\frac{1-1{,}4}{1{,}4}}=579~\text{K}.
+\]
+
+\textbf{b.)} Helium:
+\[
+T_2=300\left(\frac{1}{10}\right)^{\frac{1-1{,}67}{1{,}67}}=756~\text{K}.
+\]
+
+\jawaban{T_{2,\text{udara}}=579~\text{K},\qquad T_{2,\text{He}}=756~\text{K}}
+
+% =========================================================
+\newpage
+\section*{Soal 3}
+\textbf{(16 menit)} Sebuah strip bimetal memiliki ketebalan total $x$, dan temperatur $T$. Jari-jari kelengkungan strip adalah $R$ (lihat gambar). Strip dipanaskan dengan pertambahan suhu sebesar $\Delta T$. Koefisien muai panjang kedua logam masing-masing adalah $\alpha_1$ dan $\alpha_2$, dengan ketentuan $\alpha_2>\alpha_1$. Anggap ketebalan masing-masing strip sama dan tidak berubah selama suhu berubah, serta $x\ll R$. Tentukan nilai $R$ dinyatakan dalam $x$, $\alpha_1$, $\alpha_2$ dan $T$.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.3\textwidth]{Gambar/3,2 termo 2022.png}
+\end{figure}
+
+\vspace{0.5cm}
+\diketahui
+
+Tebal $(x)$, Temperatur $(T)$, Jari-jari $(R)$.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.5\textwidth]{Gambar/3 termo 2022.png}
+\end{figure}
+
+\vspace{0.5cm}
+\penyelesaian
+
+Rumus pemuaian:
+\[
+l_1=l_0(1+\alpha_1\Delta T),
+\]
+\[
+l_2=l_0(1+\alpha_2\Delta T).
+\]
+
+Rumus melingkar:
+\[
+l_1=R_1\theta,
+\]
+\[
+l_2=R_2\theta,
+\]
+di mana $\theta=\text{rad}$.
+
+\[
+l_1=\left(R-\frac{x}{4}\right)\theta,
+\]
+\[
+l_2=\left(R+\frac{x}{4}\right)\theta,
+\]
+$\left(R+\frac{x}{4}\ \&\ R-\frac{x}{4}\right)$ diambil dari tengah metal ke pusat kelengkungan.
+
+Kita substitusikan rumus pemuaian dan melingkar:
+
+Kita asumsikan selisih dari panjang $l_2-l_1$ itu sama antara rumus pemuaian dan rumus melingkar. Jadi,
+\[
+\text{Rumus pemuaian}=\text{rumus melingkar},
+\]
+\[
+l_2-l_1=l_2-l_1,
+\]
+\[
+l_0(1+\alpha_2\Delta T)-l_0(1+\alpha_1\Delta T)
+=
+\left(R+\frac{x}{4}\right)\theta-\left(R-\frac{x}{4}\right)\theta,
+\]
+\[
+l_0(\alpha_2-\alpha_1)\Delta T=\frac{x}{2}\theta.
+\]
+Karena:
+\[
+l_0=R\theta\quad(\text{rumus dasar melingkar}),
+\]
+kita substitusikan:
+\[
+R\theta(\alpha_2-\alpha_1)\Delta T=\frac{x}{2}\theta,
+\]
+\[
+R(\alpha_2-\alpha_1)\Delta T=\frac{x}{2},
+\]
+\[
+R=\frac{x}{2(\alpha_2-\alpha_1)\Delta T}.
+\]
+
+\jawaban{R=\frac{x}{2(\alpha_2-\alpha_1)\Delta T}}
+
+% =========================================================
+\newpage
+\section*{Soal 5}
+\textbf{(23 menit)} Nilai kapasitas kalor suatu zat padat merupakan fungsi dari temperatur $T$ dan dapat dinyatakan dalam bentuk:
+\[
+C(T)=c_1\left(\frac{2T}{T_1}-1\right)
+\quad\text{jika}\quad
+\frac{T_1}{2}<T<T_1.
+\]
+Di luar batas temperatur tersebut, nilai $C(T)=0$. Nilai $T_1$ adalah konstan, dan berlaku ketentuan untuk entropi berupa $S(0)=0$ dan $S(\infty)=Nk\ln 2$. Tentukan nilai $c_1$ (nyatakan dalam $N$ dan $k$).
+
+\vspace{0.5cm}
+\penyelesaian
+
+Rumus entropi:
+\[
+dS=\frac{C(T)}{T}\,dT.
+\]
+Karena di soal ada nilai $S(\infty)$, maka kita memakai
+\[
+\int_{0}^{\infty}dS=\int_{0}^{\infty}\frac{C(T)}{T}\,dT,
+\]
+\[
+S(\infty)-S(0)=\int_{0}^{\infty}\frac{C(T)}{T}\,dT,
+\]
+\[
+S(\infty)=\int_{0}^{\infty}\frac{C(T)}{T}\,dT.
+\]
+Karena ada batasan $T$ suhu di soal, maka kita pakai batasan tersebut.
+\[
+S(\infty)=\int \frac{C(T)}{T}\,dT.
+\]
+Kita masukkan nilai $C(T)$:
+\[
+S(\infty)=c_1\int_{\frac{T_1}{2}}^{T_1}\left(\frac{2}{T_1}-\frac{1}{T}\right)dT,
+\]
+\[
+S(\infty)=\left[c_1\left(\frac{2T}{T_1}-\ln T\right)\right]_{\frac{T_1}{2}}^{T_1}=c_1(1-\ln 2).
+\]
+Kita substitusikan $S$ dengan nilai S yang diketahui di soal:
+\[
+Nk\ln 2=c_1(1-\ln 2),
+\]
+\[
+c_1=\frac{Nk\ln 2}{1-\ln 2}.
+\]
+
+\jawaban{c_1=\frac{Nk\ln 2}{1-\ln 2}}

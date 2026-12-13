@@ -1,0 +1,470 @@
+\chapter{Elektrodinamika ONMIPA Wilayah 2023}
+
+% =========================================================
+\section*{Soal 6}
+\textbf{(10 menit)} Suatu partikel bermassa $m$ dan memiliki muatan listrik $q$ berada dalam daerah dengan potensial listrik $V=x-y+xy+2z$. Tentukanlah percepatan yang dialami oleh partikel tersebut di titik $(0,0,0)$.
+
+\vspace{0.5cm}
+\diketahui
+\[
+\begin{aligned}
+m\;(\text{massa}),\quad &q\;(\text{muatan listrik}),\quad V=\text{potensial listrik},\\
+V&=x-y+xy-2z
+\tag{1}
+\end{aligned}
+\]
+\[
+\text{"}a\text{" di titik }(0,0,0)=?
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+Rumus gaya Newton:
+\[
+\sum F=ma.
+\tag{2}
+\]
+\[
+F=qE.
+\tag{3}
+\]
+
+Rumus medan listrik:
+\[
+E=-\nabla V,
+\]
+\[
+E=-\frac{\partial V}{\partial x}\hat{i}
+-\frac{\partial V}{\partial y}\hat{j}
+-\frac{\partial V}{\partial z}\hat{k}.
+\tag{4}
+\]
+
+Masukkan (1) ke (4):
+\[
+E=-(1+y)\hat{i}-(-1+x)\hat{j}-2\hat{k}.
+\]
+Karena mencari di titik $(x,y,z)=(0,0,0)$, jadi nilai $x$, $y$, dan $z$ kita masukkan $0$:
+\[
+E=-1\hat{i}+1\hat{j}-2\hat{k}.
+\tag{5}
+\]
+
+Masukkan (5) ke (3):
+\[
+F=q(-1\hat{i}+1\hat{j}-2\hat{k}).
+\tag{6}
+\]
+
+Substitusi (6) dan (2):
+\[
+ma=q(-1\hat{i}+1\hat{j}-2\hat{k}).
+\]
+Dan karena kita mencari percepatan ($a$)-nya, maka
+\[
+a=\frac{q(-1\hat{i}+1\hat{j}-2\hat{k})}{m}.
+\]
+
+\jawaban{\mathbf a=\frac{q}{m}(-\hat{i}+\hat{j}-2\hat{k})}
+
+% =========================================================
+\newpage
+\section*{Soal 7}
+\textbf{(10 menit)} Tentukan energi yang dimiliki oleh sebuah kulit bola bermuatan listrik $q$ dan berjari-jari $R$.
+
+\vspace{0.5cm}
+\diketahui
+$q=$ muatan listrik,
+
+$R=$ jari-jari,
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.3\textwidth]{Gambar/2 elektro 2023.png}
+\end{figure}
+
+Energi total $(U)=?$
+
+\vspace{0.5cm}
+\penyelesaian
+
+Rumus energi total:
+\[
+U=\int u\,d\tau.
+\tag{1}
+\]
+\[
+\tau=\text{volume},
+\]
+\[
+u=\text{rapat energi}.
+\]
+Karena volume ($\tau$) dan rapat energi ($u$) belum diketahui maka kita cari.
+
+Mencari rapat energi ($u$):
+\[
+u=\frac{1}{2}\varepsilon_0 E^2.
+\tag{2}
+\]
+\[
+E=\text{medan listrik},
+\]
+\[
+\varepsilon_0=\text{permitivitas hampa}.
+\]
+Karena medan listrik ($E$) belum diketahui maka kita cari.
+
+Mencari nilai $E$ (medan listrik):
+
+Hukum Gauss:
+\[
+\nabla\cdot E=\frac{q}{\varepsilon_0}.
+\]
+\[
+\oint E\,dA=\frac{q}{\varepsilon_0},
+\]
+\[
+E\cdot A=\frac{q}{\varepsilon_0}.
+\tag{3}
+\]
+Karena luas ($A$) belum diketahui maka kita cari.
+
+Mencari $A$:
+\[
+\text{luas bola}=4\pi r^2,
+\]
+\[
+E\cdot 4\pi r^2=\frac{q}{\varepsilon_0},
+\]
+\[
+E=\frac{q}{4\pi r^2\varepsilon_0}.
+\tag{4}
+\]
+
+Masukkan (4) ke (2) untuk menemukan $u$:
+\[
+u=\frac{1}{2}\varepsilon_0\left(\frac{q}{4\pi r^2\varepsilon_0}\right)^2.
+\tag{5}
+\]
+
+Karena $u$ sudah diketahui maka sekarang kita mencari $d\tau$. Untuk mencari $d\tau$ kita ubah menjadi $dr$ dikarenakan variabel yang kita ketahui ialah $R$ (jari-jari) yang mana bisa dikerjakan dengan $dr$.
+
+Jadikan $d\tau$ menjadi $dr$:
+\[
+\text{volume bola }(\tau)=\frac{4}{3}\pi r^3,
+\]
+\[
+d\tau=\frac{4}{3}\pi\cdot 3r^2\,dr,
+\]
+\[
+d\tau=4\pi r^2\,dr.
+\tag{6}
+\]
+
+Masukkan (6) ke (1):
+\[
+U=\int_{R}^{\infty}u\,4\pi r^2\,dr.
+\tag{7}
+\]
+
+Hukum Gauss: medan listrik ($E$) di dalam bola itu $0$,
+\[
+\text{jadi untuk }r<R,\text{ maka }E=0\text{ dan}
+\]
+\[
+U=0.
+\]
+Sedangkan, $r\ge R$ maka berlaku $\nabla\cdot E=\dfrac{q}{\varepsilon_0}$.
+
+Masukkan (5) ke (7):
+\[
+U=\int_{R}^{\infty}\frac{1}{2}\varepsilon_0\left(\frac{q}{4\pi r^2\varepsilon_0}\right)^2 4\pi r^2\,dr,
+\]
+\[
+U=\int_{R}^{\infty}\frac{q^2}{8\pi r^2\varepsilon_0}\,dr,
+\]
+\[
+U=\frac{q^2}{8\pi R\varepsilon_0}.
+\]
+
+\jawaban{U=\frac{q^2}{8\pi\varepsilon_0 R}}
+
+% =========================================================
+\newpage
+\section*{Soal 8}
+\textbf{(15 menit)} Sebuah bola bermuatan listrik berjari-jari $R$ memiliki distribusi muatan listrik yang diberikan oleh
+\[
+\rho(r)=
+\begin{cases}
+\rho_0, & r<R,\\
+0, & \text{untuk }r>R,
+\end{cases}
+\]
+dengan $r$ adalah jarak radial dari pusat bola. Tentukanlah kuat medan listrik di dalam dan di luar bola.
+
+\vspace{0.5cm}
+\diketahui
+\[
+R\;(\text{jari-jari bola}),\quad r\;(\text{jarak dari pusat bola}),
+\]
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.5\textwidth]{Gambar/3 elektro 2023.png}
+\end{figure}
+
+\[
+\rho=\rho_0\frac{r}{R}\text{ untuk }r<R
+\tag{1}
+\]
+\[
+\rho=0\text{ untuk }r>R.
+\tag{2}
+\]
+Mencari $E$ (medan listrik)?
+
+\vspace{0.5cm}
+\penyelesaian
+
+Hukum Gauss:
+\[
+\oint E\,dA=\frac{q}{\varepsilon_0},
+\]
+\[
+E\cdot A=\frac{q}{\varepsilon_0},
+\]
+\[
+E=\frac{q}{A\varepsilon_0}.
+\tag{3}
+\]
+
+Karena $A$ (luas) belum diketahui, maka kita mencari $A$.
+
+Rumus luas bola:
+\[
+A=4\pi r^2.
+\tag{4}
+\]
+
+Masukkan (4) ke (3):
+\[
+E=\frac{q}{4\pi r^2\varepsilon_0}.
+\tag{5}
+\]
+
+Karena $q$ (muatan) belum diketahui maka kita mencari $q$ (muatan listrik):
+\[
+q=\rho V.
+\]
+Jadikan bentuk integral karena disesuaikan dengan posisi $r$:
+\[
+q=\int \rho\,dV.
+\]
+
+Pertama cari "$r$" di \textbf{dalam bola}:
+\[
+q=\int_{0}^{r}\rho\,dV.
+\tag{6}
+\]
+
+Masukkan (1) ke (6):
+\[
+q=\int_{0}^{r}\frac{\rho_0 r}{R}\,dV.
+\tag{7}
+\]
+
+Ubah $dV$ menjadi $dr$ supaya bisa diselesaikan dengan fungsi $r$:
+\[
+V=\frac{4}{3}\pi r^3,
+\]
+\[
+\frac{dV}{dr}=4\pi r^2,
+\]
+\[
+dV=4\pi r^2\,dr.
+\tag{8}
+\]
+
+Masukkan (8) ke (7):
+\[
+q=\int_{0}^{r}\frac{\rho_0 r}{R}4\pi r^2\,dr,
+\]
+\[
+q=\frac{\pi\rho_0 r^4}{R}.
+\tag{9}
+\]
+
+Masukkan (9) ke (5):
+\[
+E=\frac{\frac{\pi\rho_0 r^4}{R}}{4\pi r^2\varepsilon_0},
+\]
+\[
+E_{\text{dalam}}=\frac{\rho_0 r^2}{4R\varepsilon_0}.
+\]
+
+Mencari $E$ di \textbf{luar bola}:
+\[
+q=\int_{0}^{R}\rho\,dV.
+\]
+(Batas atas $R$ karena nilai $\rho$ melebihi $R$ bernilai $0$.)
+\[
+q=\int_{0}^{R}\frac{\rho_0 r}{R}\,dV.
+\tag{10}
+\]
+
+Ubah $dV$ menjadi $dr$:
+\[
+V=\frac{4}{3}\pi r^3,
+\]
+\[
+\frac{dV}{dr}=4\pi r^2,
+\]
+\[
+dV=4\pi r^2\,dr.
+\tag{11}
+\]
+
+Masukkan (11) ke (10):
+\[
+q=\int_{0}^{R}\frac{\rho_0 r}{R}4\pi r^2\,dr,
+\]
+\[
+q=\rho_0\pi R^3.
+\tag{12}
+\]
+
+Masukkan (12) ke (5):
+\[
+E=\frac{\rho_0\pi R^3}{4\pi r^2\varepsilon_0},
+\]
+\[
+E_{\text{luar}}=\frac{\rho_0 R^3}{4\varepsilon_0 r^2}.
+\]
+
+\jawaban{E_{\text{dalam}}=\frac{\rho_0 r^2}{4R\varepsilon_0},\qquad E_{\text{luar}}=\frac{\rho_0 R^3}{4\varepsilon_0 r^2}}
+
+% =========================================================
+\newpage
+\section*{Soal 9}
+\textbf{(20 menit)} Sebuah kapasitor pelat sejajar dengan luas pelat $0{,}2~\text{m}^2$ dan jarak antar pelat $1~\text{cm}$ diisi daya $1000~\text{V}$ dan kemudian diputuskan dari baterai. Tentukan:
+\begin{enumerate}[label=\alph*.]
+\item usaha yang diperlukan untuk menarik pelat-pelat tersebut agar jarak antar pelatnya menjadi $2\times$ semula,
+\item tegangan akhir kapasitor.
+\end{enumerate}
+
+\vspace{0.5cm}
+\diketahui
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.3\textwidth]{Gambar/4 elektro 2023.png}
+\end{figure}
+
+\[
+A=0{,}2~\text{m}^2,
+\]
+\[
+d=1~\text{cm}=0{,}01~\text{m},
+\]
+\[
+V=1000~\text{V},
+\]
+$q$ (muatan)-nya tetap karena baterai diputus ($Q_0=Q'$).
+\[
+Q_0=Q'
+\tag{1}
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+\textbf{a.)} Mencari $W$ (usaha):
+
+Perubahan jarak $d$ pada kondisi akhir:
+\[
+d'=2d_0.
+\tag{2}
+\]
+
+Rumus kapasitansi awal:
+\[
+C_0=\frac{\varepsilon_0 A}{d_0}.
+\tag{3}
+\]
+
+Rumus kapasitansi akhir:
+\[
+C'=\frac{\varepsilon_0 A}{d'}.
+\tag{4}
+\]
+
+Rumus muatan ($Q$):
+\[
+Q=CV.
+\tag{5}
+\]
+
+Mencari usaha ($W$):
+\[
+W=\Delta U=U'-U_0.
+\tag{6}
+\]
+
+Mencari energi awal ($U_0$) dengan rumus energi dalam:
+\[
+U_0=\frac{1}{2}C_0V_0^2.
+\tag{7}
+\]
+
+Mencari energi akhir ($U'$) dengan rumus energi dalam:
+\[
+U'=\frac{1}{2}C'V'^2.
+\tag{8}
+\]
+
+Masukkan (2) ke (4) untuk mencari kapasitansi akhir:
+\[
+C'=\frac{\varepsilon_0 A}{2d_0}=\frac{1}{2}C_0.
+\tag{9}
+\]
+
+Masukkan (8) untuk mencari energi akhir:
+\[
+U'=\frac{1}{2}C'V'^2=\frac{1}{2}\frac{Q^2}{C'}.
+\tag{10}
+\]
+
+Karena $Q_0=Q'$, maka berlaku juga $C_0V_0=C'V'$.
+
+Masukkan (5) dan (9) ke (10):
+\[
+U'=\frac{1}{2}\left(\frac{C_0^2V_0^2}{\frac{1}{2}C_0}\right),
+\]
+\[
+U'=C_0V_0^2.
+\tag{11}
+\]
+
+Masukkan (7) dan (11) ke (6) untuk mencari usaha:
+\[
+W=U'-U_0=C_0V_0^2-\frac{1}{2}C_0V_0^2=\frac{1}{2}C_0V_0^2,
+\]
+\[
+W=\frac{1}{2}\frac{\varepsilon_0 A V_0^2}{d}=8{,}85\times 10^{-5}~\text{J}.
+\]
+
+\textbf{b.)} Tegangan akhir ($V'$):
+
+Berlaku (1):
+\[
+Q=C'V'=C_0V_0,
+\]
+\[
+V'=\frac{Q}{C'},
+\]
+\[
+V'=\frac{C_0V_0}{\frac{1}{2}C_0}=2V_0=2000~\text{V}.
+\]
+
+\jawaban{W=8{,}85\times 10^{-5}~\text{J},\qquad V'=2000~\text{V}}

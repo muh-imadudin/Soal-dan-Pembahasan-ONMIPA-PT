@@ -1,0 +1,282 @@
+\chapter{Elektrodinamika ONMIPA Wilayah 2024}
+
+% =========================================================
+\section*{Soal 6}
+\textbf{(10 menit)} Bila $\vec{B}$ adalah medan magnetik dan $\vec{\nabla}$ adalah turunan berarah atau gradien, maka hukum Gauss untuk medan $\vec{B}$ adalah \ldots
+
+\vspace{0.5cm}
+\diketahui
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.7\textwidth]{Gambar/1 elektro 2024.png}
+\end{figure}
+\[
+\vec{B}\;(\text{medan magnetik}),\quad
+\vec{\nabla}\;(\text{gradien})
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+Di setiap titik memiliki nilai divergensi $B=0$ dikarenakan ada aliran masuk dan keluar seperti ilustrasi di atas.
+
+Hukum Maxwell:
+\jawaban{
+\nabla\cdot\vec{B}=0
+\quad\text{(bentuk gradien)}
+}
+
+\jawaban{
+\oint \vec{B}\cdot d\vec{A}=0
+\quad\text{(bentuk integral)}
+}
+
+% =========================================================
+\newpage
+\section*{Soal 7}
+\textbf{(15 menit)} Tinjau sebuah pelat bermuatan dengan rapat muatan yang seragam (homogen) $\sigma$ dan berada dalam vakum dengan permitivitas $\varepsilon_0$. Tentukan medan listrik di sekitar pelat dinyatakan dalam parameter yang diketahui.
+
+\vspace{0.5cm}
+\diketahui
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.3\textwidth]{Gambar/2 elektro 2024.drawio.png}
+\end{figure}
+
+\[
+\sigma\;(\text{rapat muatan}),\quad
+\varepsilon_0\;(\text{permitivitas})
+\]
+\[
+E=?
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+Rumus rapat muatan:
+\[
+\sigma=\frac{q}{A}.
+\]
+
+Hukum Gauss:
+\[
+\oint \vec{E}\cdot dA=\frac{q}{\varepsilon_0}.
+\]
+Karena ada 2 sisi yang mengeluarkan muatan, jadi $\oint \vec{E}\cdot dA=2EA$.
+\[
+2E\cdot A=\frac{q}{\varepsilon_0},
+\]
+\[
+E=\frac{q}{2A\cdot\varepsilon_0},
+\]
+\[
+E=\frac{\sigma}{2\varepsilon_0}.
+\]
+
+\jawaban{E=\frac{\sigma}{2\varepsilon_0}}
+
+% =========================================================
+\newpage
+\section*{Soal 8}
+\textbf{(20 menit)} Tinjau sebuah kapasitor pelat sejajar dengan rapat muatan yang seragam (homogen) $\sigma$, luas permukaan $A$ dan jarak antar pelat $d$. Bila ruang di antara pelat adalah vakum dengan permitivitas $\varepsilon_0$, tentukan kapasitansi dari kapasitor tersebut (dinyatakan dalam parameter-parameter di atas).
+
+\vspace{0.5cm}
+\diketahui
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.3\textwidth]
+    {Gambar/4 elektro 2023.png}
+\end{figure}
+
+\[
+\sigma\;(\text{rapat muatan}),\quad
+A\;(\text{luas}),\quad
+d\;(\text{jarak}),\quad
+\varepsilon_0\;(\text{permitivitas})
+\]
+\[
+C\;(\text{kapasitansi})=?
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+Rumus muatan ($q$):
+\[
+q=CV=\sigma A.
+\]
+\[
+C=\frac{q}{V}
+\tag{1}
+\]
+
+Mencari $q$ pada (1) dengan rumus muatan ($q$):
+\[
+q=\sigma\cdot A.
+\tag{2}
+\]
+
+Mencari $V$ pada (1) dengan rumus beda potensial ($V$):
+\[
+V=E\cdot d.
+\tag{3}
+\]
+
+Mencari $E$ pada (3) dengan Hukum Gauss:
+\[
+\oint \vec{E}\cdot dA=\frac{q}{\varepsilon_0},
+\]
+\[
+E\cdot A=\frac{q}{\varepsilon_0},
+\]
+\[
+E=\frac{q}{\varepsilon_0\cdot A}.
+\tag{4}
+\]
+
+Masukkan (4) ke (3):
+\[
+V=\frac{q\cdot d}{\varepsilon_0\cdot A},
+\]
+\[
+V=\sigma\cdot\frac{d}{\varepsilon_0}.
+\tag{5}
+\]
+
+Masukkan (2) dan (5) ke (1) untuk menghitung $C$:
+\[
+C=\frac{q}{V},
+\]
+\[
+C=A\cdot\frac{\varepsilon_0}{d}.
+\]
+
+\jawaban{C=\frac{\varepsilon_0 A}{d}}
+
+% =========================================================
+\newpage
+\section*{Soal 9}
+\textbf{(20 menit)} Suatu arus yang besarnya $I$ dialirkan hanya pada permukaan selubung silinder tembaga berjari-jari $a$ yang sangat panjang seperti dalam gambar. Tentukan besarnya medan magnet di dalam tabung ($r<a$) dan di luar tabung ($r\ge a$).
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.4\textwidth]
+    {Gambar/4 elektro 2024.png}
+\end{figure}
+
+\vspace{0.5cm}
+\diketahui
+
+\[
+I\;(\text{arus}),\quad
+a\;(\text{jari-jari}).
+\]
+Arus ($I$) hanya pada permukaan.
+
+Dicari: $B$ pada $r<a$ dan $r\ge a$.
+
+\vspace{0.5cm}
+\penyelesaian
+
+Rumus Hukum Ampere:
+\[
+\oint \vec{B}\cdot dl=\mu_0 I.
+\]
+
+Tinjau $B$ pada $r<a$:
+\[
+\oint \vec{B}=\mu_0 I,
+\]
+\[
+B\cdot 2\pi r=\mu_0 I.
+\]
+Karena arus ($I$) hanya pada permukaan, maka $I$ pada $r<a$ sama dengan $0$.
+\[
+B\cdot 2\pi r=0,
+\]
+\[
+B=0.
+\]
+
+Tinjau $B$ pada $r\ge a$:
+\[
+\oint \vec{B}\cdot dl=\mu_0 I,
+\]
+\[
+B\cdot 2\pi r=\mu_0 I,
+\]
+\[
+B=\frac{\mu_0 I}{2\pi r}.
+\]
+
+\jawaban{B_{r<a}=0,\qquad B_{r\ge a}=\frac{\mu_0 I}{2\pi r}}
+
+% =========================================================
+\newpage
+\section*{Soal 10}
+\textbf{(25 menit)} Kumparan 1 memiliki induktansi $L_1=25~\text{mH}$ dan jumlah lilitan $N_1=100$ lilitan. Kumparan 2 memiliki induktansi $L_2=40~\text{mH}$ dan jumlah lilitan $N_2=200$ lilitan. Kedua kumparan berada pada posisi yang tetap dan memiliki induktansi bersama $3~\text{mH}$. Pada waktu tertentu, arus pada kumparan 1 adalah $6~\text{mA}$ dan laju perubahan arusnya adalah $4~\text{A/s}$. Tentukan fluks magnetik dan besar GGL induksi diri pada kumparan 1.
+
+\vspace{0.5cm}
+\diketahui
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.6\textwidth]{Gambar/5 elektro 2024.png}
+\end{figure}
+
+\[
+I=6~\text{mA},
+\]
+\[
+L_1=25~\text{mH}=0{,}025~\text{H},
+\]
+\[
+N_1=100~\text{lilitan},
+\]
+\[
+\frac{dI}{dt}=4~\text{A/s},
+\]
+\[
+\text{Fluks }(\phi)=?,\qquad
+\text{GGL }(\varepsilon)=?
+\]
+
+\vspace{0.5cm}
+\penyelesaian
+
+Rumus GGL:
+\[
+\varepsilon=-\frac{N\,d\phi}{dt}=-\frac{L\,dI}{dt}.
+\]
+
+Menghitung GGL:
+\[
+\varepsilon=-\frac{L\,dI}{dt},
+\]
+\[
+\varepsilon=-0{,}025\cdot 4=-0{,}1~\text{volt}.
+\]
+
+Mencari fluks:
+\[
+-\frac{N\,d\phi}{dt}=-\frac{L\,dI}{dt},
+\]
+\[
+N\,d\phi=L\,dI,
+\]
+\[
+\int_{0}^{\phi} N\,d\phi=\int_{0}^{I} L\,dI,
+\]
+\[
+N\cdot\phi=L\cdot I,
+\]
+\[
+\phi=L\cdot\frac{I}{N}
+=\frac{0{,}025\cdot 0{,}006}{100}
+=1{,}5\times 10^{-6}~\text{Wb}.
+\]
+
+\jawaban{\phi=1{,}5\times 10^{-6}~\text{Wb},\qquad \varepsilon=-0{,}1~\text{V}}
